@@ -7,6 +7,195 @@
  <atom:link href="http://www.gettyimg.com/" rel="self" type="application/rss+xml" />
 
  <item>
+                <title><![CDATA[【Music Videos】Miley Cyrus - River / Apple Music 2160p HEVC / PCM 2.0 / E-AC-3 JOC 5.1 / DTS 5.1 / AAC 2.0]]></title>
+                <link><![CDATA[https://sharemania.us/threads/miley-cyrus-river-apple-music-2160p-hevc-pcm-2-0-e-ac-3-joc-5-1-dts-5-1-aac-2-0.315412/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<div style="text-align: center"><img src="https://i.postimg.cc/JzTf0Skh/Miley-Cyrus-River-(Apple-Music-2160p-HEVC-PCM-Dolby-Atmos-DTS-AAC)-collage-7766.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.postimg.cc/JzTf0Skh/Miley-Cyrus-River-(Apple-Music-2160p-HEVC-PCM-Dolby-Atmos-DTS-AAC)-collage-7766.jpg" /> <br />
+<b>Video Source: Apple Music<br />
+PCM audio downloaded, adjusted and converted from Qobuz.<br />
+Dolby Atmos audio remixed by me.<br />
+DTS audio remixed by me.<br />
+Original AAC audio.<br />
+<br />
+</b>&#8203;</div><b><br />
+
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">MediaInfo</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">
+
+<div class="bbCodeBlock bbCodeCode">
+	<div class="type">Code:</div>
+	<pre>Format                      : Matroska
+
+Format version              : Version 4
+File size                   : 313 MiB
+Duration                    : 2 min 41 s
+Overall bit rate            : 16.3 Mb/s
+Frame rate                  : 23.976 FPS
+Title                       : River
+Encoded date                : 2026-11-30 02:11:28 UTC
+Writing application         : mkvmerge 104.0 ('Chimera') 64-bit
+Writing library             : libebml v1.4.7 + libmatroska v1.7.2
+Cover                       : Yes
+Cover description           : cover.jpg
+Cover type                  : Cover
+Attachments                 : cover.jpg
+
+Video
+ID                          : 1
+Format                      : HEVC
+Format/Info                 : High Efficiency Video Coding
+Format profile              : Main 10@L5@High
+Codec ID                    : V_MPEGH/ISO/HEVC
+Duration                    : 2 min 41 s
+Bit rate                    : 11.8 Mb/s
+Width                       : 3 128 pixels
+Height                      : 2 160 pixels
+Display aspect ratio        : 1.448
+Frame rate mode             : Constant
+Frame rate                  : 23.976 (23976/1000) FPS
+Color space                 : YUV
+Chroma subsampling          : 4:2:0
+Bit depth                   : 10 bits
+Bits/(Pixel*Frame)          : 0.073
+Stream size                 : 226 MiB (72%)
+Language                    : English
+Default                     : Yes
+Forced                      : No
+Color range                 : Limited
+Color primaries             : BT.709
+Transfer characteristics    : BT.709
+Matrix coefficients         : BT.709
+
+Audio #1
+ID                          : 2
+Format                      : PCM
+Format settings             : Little / Signed
+Codec ID                    : A_PCM/INT/LIT
+Duration                    : 2 min 41 s
+Bit rate mode               : Constant
+Bit rate                    : 2 117 kb/s
+Channel(s)                  : 2 channels
+Sampling rate               : 44.1 kHz
+Frame rate                  : 25.002 FPS (1764 SPF)
+Bit depth                   : 24 bits
+Delay relative to video     : -41 ms
+Stream size                 : 40.7 MiB (13%)
+Title                       : PCM Lossless 2.0
+Default                     : Yes
+Forced                      : No
+
+Audio #2
+ID                          : 3
+Format                      : E-AC-3 JOC
+Format/Info                 : Enhanced AC-3 with Joint Object Coding
+Commercial name             : Dolby Digital Plus with Dolby Atmos
+Codec ID                    : A_EAC3
+Duration                    : 2 min 41 s
+Bit rate mode               : Constant
+Bit rate                    : 768 kb/s
+Channel(s)                  : 6 channels
+Channel layout              : L R C LFE Ls Rs
+Sampling rate               : 48.0 kHz
+Frame rate                  : 31.250 FPS (1536 SPF)
+Compression mode            : Lossy
+Delay relative to video     : -41 ms
+Stream size                 : 14.8 MiB (5%)
+Title                       : Dolby Atmos
+Service kind                : Complete Main
+Default                     : Yes
+Forced                      : No
+Complexity index            : 16
+Number of dynamic objects   : 15
+Bed channel count           : 1 channel
+Bed channel configuration   : LFE
+Dialog Normalization        : -19 dB
+compr                       : -0.28 dB
+dmixmod                     : Lt/Rt
+ltrtcmixlev                 : -3.0 dB
+ltrtsurmixlev               : -3.0 dB
+lorocmixlev                 : -3.0 dB
+lorosurmixlev               : -3.0 dB
+dialnorm_Average            : -19 dB
+dialnorm_Minimum            : -19 dB
+dialnorm_Maximum            : -19 dB
+
+Audio #3
+ID                          : 4
+Format                      : DTS
+Format/Info                 : Digital Theater Systems
+Codec ID                    : A_DTS
+Duration                    : 2 min 41 s
+Bit rate mode               : Constant
+Bit rate                    : 1 344 kb/s
+Channel(s)                  : 6 channels
+Channel layout              : C L R Ls Rs LFE
+Sampling rate               : 48.0 kHz
+Frame rate                  : 93.750 FPS (512 SPF)
+Bit depth                   : 16 bits
+Compression mode            : Lossy
+Delay relative to video     : -41 ms
+Stream size                 : 25.9 MiB (8%)
+Title                       : DTS 5.1
+Default                     : Yes
+Forced                      : No
+
+Audio #4
+ID                          : 5
+Format                      : AAC LC
+Format/Info                 : Advanced Audio Codec Low Complexity
+Codec ID                    : A_AAC-2
+Duration                    : 2 min 41 s
+Bit rate                    : 276 kb/s
+Channel(s)                  : 2 channels
+Channel layout              : L R
+Sampling rate               : 48.0 kHz
+Frame rate                  : 46.875 FPS (1024 SPF)
+Compression mode            : Lossy
+Delay relative to video     : -41 ms
+Stream size                 : 5.32 MiB (2%)
+Title                       : AAC 2.0
+Default                     : Yes
+Forced                      : No
+
+Image
+Type                        : Cover
+Title                       : cover.jpg
+Format                      : JPEG
+Muxing mode                 : Attachment
+Width                       : 1 200 pixels
+Height                      : 675 pixels
+Color space                 : YUV
+Chroma subsampling          : 4:2:0
+Bit depth                   : 8 bits
+Compression mode            : Lossy
+Stream size                 : 53.3 KiB (0%)</pre>
+</div></div>
+</div><br />
+<br />
+</b><br />
+<div style="text-align: center"><b>Download (G.Drive)<br />
+
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must reply before you can see the hidden data contained here.</blockquote>
+</div></b>&#8203;</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[narXerino]]></author>
+                <pubDate>Mon, 30 Nov 2026 10:25:34 +0800</pubDate>
+                </item>
+<item>
                 <title><![CDATA[【Requests】[REQ VID] - TWENTY ONE PILOTS - MORE THAN WE EVER IMAGINED DVD]]></title>
                 <link><![CDATA[https://sharemania.us/threads/twenty-one-pilots-more-than-we-ever-imagined-dvd.315411/]]></link>
                 <description><![CDATA[<article>
@@ -1694,61 +1883,6 @@ Quality:  HDTV | 1080p<br />
 Format:  MKV | 5883kbps<br />
 Length:  01:38:00 | 4.24Gb<br />
 Video:  H.264 | 1920x1080 | 16:9 | 25.000fps<br />
-Audio:  E-AC-3 | 192kbps | 48kHz | 2 channels: L R<br />
-Language:  English<br />
-<br />
-Capped by me<br />
-<br />
-Download:<br />
-Rapidgator.net, Clicknupload.click, Uploady.io<br />
-
-
-
-
-<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
-	<div class="attribution type">Hidden Content:</div>
-	<blockquote>You must either reply or click 'Like' to see the hidden information contained here.</blockquote>
-</div></div>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[barboss]]></author>
-                <pubDate>Sun, 29 Nov 2026 22:41:42 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【HD Live Performances】HDTV - U2 - Live On The BBC At Tate Modern (2026) HDTV]]></title>
-                <link><![CDATA[https://sharemania.us/threads/u2-live-on-the-bbc-at-tate-modern-2026-hdtv.315363/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					<div style="text-align: center">U2 - Live On The BBC At Tate Modern (2026) HDTV<br />
-<br />
-<img src="https://i129.fastpic.org/big/2026/1129/59/57f6eeae33d35c1bb82eb20615dc0d59.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i129.fastpic.org/big/2026/1129/59/57f6eeae33d35c1bb82eb20615dc0d59.jpg" /><br />
-<br />
-Screenshots:<br />
-<img src="https://i129.fastpic.org/big/2026/1129/e6/982acf7ffc7dab45d3f13cfb034cfde6.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i129.fastpic.org/big/2026/1129/e6/982acf7ffc7dab45d3f13cfb034cfde6.jpg" /><br />
-<br />
- Setlist:<br />
-01 - Introduce<br />
-02 - The Unforgettable Fire<br />
-03 - Bad<br />
-04 - Can&#039;t Stop Us Now<br />
-05 - MLK<br />
-06 - The Greatest Show On Earth<br />
-07 - In A Little While<br />
-08 - One<br />
-09 - Coexist (I Will Bless The Lord At All Times?)<br />
-10 - Beautiful Day<br />
-11 - With Or Without You<br />
-<br />
- Info:<br />
-Source:<br />
-<img src="https://i129.fastpic.org/big/2026/1129/c9/e6b7391a4d431bdbd7d6361605b964c9.png" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i129.fastpic.org/big/2026/1129/c9/e6b7391a4d431bdbd7d6361605b964c9.png" /><br />
-Genre:  Rock<br />
-Quality:  HDTV | 1080p<br />
-Format:  MKV | 3624kbps<br />
-Length:  01:00:00 | 1.52Gb <br />
-Video:  HEVC | 1920x1080 | 16:9 | 50.000fps<br />
 Audio:  E-AC-3 | 192kbps | 48kHz | 2 channels: L R<br />
 Language:  English<br />
 <br />
