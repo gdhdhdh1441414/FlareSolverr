@@ -7,6 +7,215 @@
  <atom:link href="http://www.gettyimg.com/" rel="self" type="application/rss+xml" />
 
  <item>
+                <title><![CDATA[【Music Videos】Madison Beer - Make You Mine (2160p HEVC + Dolby Atmos + PCM + AAC)]]></title>
+                <link><![CDATA[https://sharemania.us/threads/madison-beer-make-you-mine-2160p-hevc-dolby-atmos-pcm-aac.316111/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<b><img src="https://i.imgur.com/lXpph2s.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.imgur.com/lXpph2s.jpeg" /> <br />
+Video Source: Apple Music<br />
+Audio Source: Apple Music (E-AC-3 DD+ Dolby Atmos), Amazon Music (24-bit PCM)</b><br />
+<br />
+
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Media Info</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">
+
+<div class="bbCodeBlock bbCodeCode">
+	<div class="type">Code:</div>
+	<pre>
+General
+Unique ID                      : 117122532054748663604747665886475925316 (0x581CFAAA89289E5F74CDAC8872633744)
+Complete name                  : Madison Beer - Make You Mine (2160p HEVC + Dolby Atmos + PCM + AAC).mkv
+Format                         : Matroska
+Format version                 : Version 4 / Version 2
+File size                      : 475 MiB
+Duration                       : 4 min 15 s
+Overall bit rate               : 15.6 Mb/s
+Frame rate                     : 23.976 FPS
+Track name                     : Madison Beer - Make You Mine / Make You Mine
+ContentType                    : Music Video
+Released date                  : 2024-04-24
+Encoded date                   : 2026-12-10 20:21:29 UTC
+Writing application            : mkvmerge v79.0 ('Funeral Pyres') 64-bit
+Writing library                : libebml v1.4.4 + libmatroska v1.7.1
+ISRC                           : USSM12400758
+Copyright                      : ℗ 2024 Epic Records/Sing It Loud
+Cover                          : Yes / Yes
+Cover description              : cover.jpg / album_cover.jpg
+Cover type                     : Cover / Cover
+Comment                        : Official Dolby Atmos mix of the song, extended to cover the whole video: the video's own sounds are taken out of the video exactly (the video's song is the lossless single) and laid out around the room: the break (the music stutters - laid out like the Atmos mix around it; the hum of the light fittings around and above; the sound effect and the girl screaming in front) and the ending (she walks out of the pool: the low background music with the pool hall's reverb around and above, her footsteps in front). Video: the Apple Music 4K master, unchanged. Stereo PCM: the lossless single (24-bit) with the video's own sounds where they are; the video's original AAC is kept as the third track.
+Attachments                    : cover.jpg / album_cover.jpg
+ACTOR                          : Madison Beer
+ALBUM                          : Make You Mine - Single
+ALBUM_ARTIST                   : Madison Beer
+ARTIST                         : Madison Beer
+COMPOSER                       : Madison Beer &amp; Leroy Clampitt
+DIRECTOR                       : Madison Beer &amp; Aerin Moreno
+GENRE                          : Pop
+LABEL                          : Epic Records/Sing It Loud
+PRODUCTION_STUDIO              : Ted &amp; Jane
+
+Video
+ID                             : 1
+Format                         : HEVC
+Format/Info                    : High Efficiency Video Coding
+Format profile                 : Main 10@L5@High
+Codec ID                       : V_MPEGH/ISO/HEVC
+Duration                       : 4 min 15 s
+Bit rate                       : 12.0 Mb/s
+Width                          : 3 840 pixels
+Height                         : 2 076 pixels
+Display aspect ratio           : 1.85:1
+Frame rate mode                : Constant
+Frame rate                     : 23.976 (23976/1000) FPS
+Color space                    : YUV
+Chroma subsampling             : 4:2:0
+Bit depth                      : 10 bits
+Bits/(Pixel*Frame)             : 0.063
+Stream size                    : 364 MiB (77%)
+Title                          : HEVC 10-bit SDR
+Default                        : Yes
+Forced                         : No
+Color range                    : Limited
+Color primaries                : BT.709
+Transfer characteristics       : BT.709
+Matrix coefficients            : BT.709
+
+Audio #1
+ID                             : 2
+Format                         : PCM
+Format settings                : Little / Signed
+Codec ID                       : A_PCM/INT/LIT
+Duration                       : 4 min 15 s
+Bit rate mode                  : Constant
+Bit rate                       : 2 304 kb/s
+Channel(s)                     : 2 channels
+Sampling rate                  : 48.0 kHz
+Frame rate                     : 25.003 FPS (1920 SPF)
+Bit depth                      : 24 bits
+Stream size                    : 70.1 MiB (15%)
+Title                          : Stereo PCM (24-bit, 48 kHz)
+Language                       : English
+Default                        : No
+Forced                         : No
+
+Audio #2
+ID                             : 3
+Format                         : E-AC-3 JOC
+Format/Info                    : Enhanced AC-3 with Joint Object Coding
+Commercial name                : Dolby Digital Plus with Dolby Atmos
+Codec ID                       : A_EAC3
+Duration                       : 4 min 15 s
+Bit rate mode                  : Constant
+Bit rate                       : 768 kb/s
+Channel(s)                     : 6 channels
+Channel layout                 : L R C LFE Ls Rs
+Sampling rate                  : 48.0 kHz
+Frame rate                     : 31.250 FPS (1536 SPF)
+Compression mode               : Lossy
+Delay relative to video        : -5 ms
+Stream size                    : 23.4 MiB (5%)
+Title                          : Dolby Atmos (E-AC-3 JOC, 768 kb/s)
+Language                       : English
+Service kind                   : Complete Main
+Default                        : Yes
+Forced                         : No
+Complexity index               : 12
+Number of dynamic objects      : 0
+Bed channel count              : 12 channels
+Bed channel configuration      : L R C LFE Ls Rs Lb Rb Tfl Tfr Tbl Tbr
+Dialog Normalization           : -19 dB
+compr                          : -0.28 dB
+dmixmod                        : Lo/Ro
+ltrtcmixlev                    : -3.0 dB
+ltrtsurmixlev                  : -3.0 dB
+lorocmixlev                    : -3.0 dB
+lorosurmixlev                  : -3.0 dB
+dialnorm_Average               : -19 dB
+dialnorm_Minimum               : -19 dB
+dialnorm_Maximum               : -19 dB
+
+Audio #3
+ID                             : 4
+Format                         : AAC LC
+Format/Info                    : Advanced Audio Codec Low Complexity
+Codec ID                       : A_AAC-2
+Duration                       : 4 min 15 s
+Bit rate                       : 288 kb/s
+Channel(s)                     : 2 channels
+Channel layout                 : L R
+Sampling rate                  : 48.0 kHz
+Frame rate                     : 46.875 FPS (1024 SPF)
+Compression mode               : Lossy
+Stream size                    : 8.74 MiB (2%)
+Title                          : Stereo AAC (original video audio)
+Language                       : English
+Default                        : No
+Forced                         : No
+
+Text
+ID                             : 5
+Format                         : UTF-8
+Codec ID                       : S_TEXT/UTF8
+Codec ID/Info                  : UTF-8 Plain Text
+Duration                       : 3 min 42 s
+Bit rate                       : 60 b/s
+Frame rate                     : 0.301 FPS
+Count of elements              : 67
+Stream size                    : 1.66 KiB (0%)
+Title                          : English (Lyrics)
+Language                       : English
+Default                        : No
+Forced                         : No
+
+Image #1
+Type                           : Cover
+Title                          : cover.jpg
+Format                         : JPEG
+Muxing mode                    : Attachment
+Width                          : 3 840 pixels
+Height                         : 2 076 pixels
+Color space                    : YUV
+Chroma subsampling             : 4:4:4
+Bit depth                      : 8 bits
+Compression mode               : Lossy
+Stream size                    : 3.54 MiB (1%)
+
+Image #2
+Type                           : Cover
+Title                          : album_cover.jpg
+Format                         : JPEG
+Muxing mode                    : Attachment
+Width                          : 3 000 pixels
+Height                         : 3 000 pixels
+Color space                    : YUV
+Chroma subsampling             : 4:4:4
+Bit depth                      : 8 bits
+Compression mode               : Lossy
+Stream size                    : 5.15 MiB (1%)
+</pre>
+</div></div>
+</div><br />
+
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must reply before you can see the hidden data contained here.</blockquote>
+</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[c00lerthanu]]></author>
+                <pubDate>Fri, 11 Dec 2026 04:33:26 +0800</pubDate>
+                </item>
+<item>
                 <title><![CDATA[【HD Live Performances】HDTV - Taylor Swift - Christmas Tree Farm (Live at the 2019 iHeartRadio Jingle Ball) (1080p HDTV HEVC + Dolby Atmos + PCM)]]></title>
                 <link><![CDATA[https://sharemania.us/threads/taylor-swift-christmas-tree-farm-live-at-the-2019-iheartradio-jingle-ball-1080p-hdtv-hevc-dolby-atmos-pcm.316110/]]></link>
                 <description><![CDATA[<article>
@@ -3223,100 +3432,5 @@ Thanks in advance
 			</article>]]></description>
                 <author><![CDATA[eloqince]]></author>
                 <pubDate>Thu, 10 Dec 2026 13:57:24 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【Interviews / TV shows / Others】WEB-DL - Prêmio Multishow 2026 - 1080p.H264.AAC 2.0 + SUBS JFSZ [FULL]]]></title>
-                <link><![CDATA[https://sharemania.us/threads/pr%C3%AAmio-multishow-2026-1080p-h264-aac-2-0-subs-jfsz-full.316061/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					<img src="https://i.imgur.com/p7BwY4O.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.imgur.com/p7BwY4O.jpeg" /> <br />
-<img src="https://i.imgur.com/Nc8E9Ru.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.imgur.com/Nc8E9Ru.jpeg" /> <br />
-<br />
- <br />
-<br />
-
-
-
-<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
-	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
-		title="Click to reveal or hide spoiler"
-		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">MediaInfo MULTISHOW</span></span></button>
-	<div class="SpoilerTarget bbCodeSpoilerText">
-
-<div class="bbCodeBlock bbCodeCode">
-	<div class="type">Code:</div>
-	<pre>
-General
-Unique ID                                : 24856303038601707149370617068601385115 (0x12B3265B729A3E43A06100640BC2A09B)
-Complete name                            : Prêmio Multishow 2026 - 1080p.H264.AAC 2.0 JFSZ.mkv
-Format                                   : Matroska
-Format version                           : Version 4
-File size                                : 6.15 GiB
-Duration                                 : 2 h 36 min
-Overall bit rate                         : 5 635 kb/s
-Frame rate                               : 30.000 FPS
-Writing application                      : Lavf61.7.100
-Writing library                          : Lavf61.7.100
-ErrorDetectionType                       : Per level 1
-Video
-ID                                       : 1
-Format                                   : AVC
-Format/Info                              : Advanced Video Codec
-Format profile                           : High@L4.1
-Format settings                          : CABAC / 4 Ref Frames
-Format settings, CABAC                   : Yes
-Format settings, Reference frames        : 4 frames
-Format settings, GOP                     : M=4, N=48
-Format settings, Slice count             : 4 slices per frame
-Codec ID                                 : V_MPEG4/ISO/AVC
-Duration                                 : 2 h 36 min
-Bit rate mode                            : Constant
-Nominal bit rate                         : 5 512 kb/s
-Width                                    : 1 920 pixels
-Height                                   : 1 080 pixels
-Display aspect ratio                     : 16:9
-Frame rate mode                          : Constant
-Frame rate                               : 30.000 FPS
-Color space                              : YUV
-Chroma subsampling                       : 4:2:0
-Bit depth                                : 8 bits
-Scan type                                : Progressive
-Bits/(Pixel*Frame)                       : 0.089
-Default                                  : No
-Forced                                   : No
-Audio
-ID                                       : 2
-Format                                   : AAC LC
-Format/Info                              : Advanced Audio Codec Low Complexity
-Codec ID                                 : A_AAC-2
-Duration                                 : 2 h 36 min
-Channel(s)                               : 2 channels
-Channel layout                           : L R
-Sampling rate                            : 48.0 kHz
-Frame rate                               : 46.875 FPS (1024 SPF)
-Compression mode                         : Lossy
-Delay relative to video                  : -1 s 344 ms
-Language                                 : Portuguese
-Default                                  : No
-Forced                                   : No
-
-</pre>
-</div></div>
-</div><br />
-<br />
-
-
-
-
-<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
-	<div class="attribution type">Hidden Content:</div>
-	<blockquote>You must reply before you can see the hidden data contained here.</blockquote>
-</div><div style="text-align: center">&#8203;</div>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[Joao Freitas Sonzer]]></author>
-                <pubDate>Thu, 10 Dec 2026 13:41:34 +0800</pubDate>
                 </item>
                 </channel></rss>
