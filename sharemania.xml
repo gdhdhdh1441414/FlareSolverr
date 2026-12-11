@@ -7,6 +7,279 @@
  <atom:link href="http://www.gettyimg.com/" rel="self" type="application/rss+xml" />
 
  <item>
+                <title><![CDATA[【Music Videos】REI AMI - 2LOUD (Official Visualizer) (1080p H.264 + Dolby Atmos + PCM)]]></title>
+                <link><![CDATA[https://sharemania.us/threads/rei-ami-2loud-official-visualizer-1080p-h-264-dolby-atmos-pcm.316194/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<img src="https://i.imgur.com/zt6SYvG.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.imgur.com/zt6SYvG.jpeg" /> <br />
+<b>Video Source: Apple Music<br />
+Audio Source: Apple Music (E-AC-3 DD+ Dolby Atmos), Amazon Music (16-bit PCM)</b><br />
+<br />
+The official visualizer with two versions of the song to choose from, each in Dolby Atmos and lossless stereo. The default is the single version, the same mix you hear in the video. The other is 2LOUD(ER), the EP version, which is a louder mix. Both are lined up with the video and come with synced English lyrics.<br />
+<br />
+
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Media Info</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">
+
+<div class="bbCodeBlock bbCodeCode">
+	<div class="type">Code:</div>
+	<pre>
+General
+Unique ID                      : 53205462264411432913253346206258055337 (0x2806FFD1FE62D91572CF580A29D848A9)
+Complete name                  : REI AMI - 2LOUD (Official Visualizer) (1080p H.264 + Dolby Atmos + PCM).mkv
+Format                         : Matroska
+Format version                 : Version 4 / Version 2
+File size                      : 274 MiB
+Duration                       : 2 min 31 s
+Overall bit rate               : 15.2 Mb/s
+Frame rate                     : 29.970 FPS
+Track name                     : REI AMI - 2LOUD (Official Visualizer) / 2LOUD (Official Visualizer)
+ContentType                    : Music Video (Official Visualizer)
+Released date                  : 2026-09-18
+Encoded date                   : 2026-12-11 17:31:20 UTC
+Writing application            : mkvmerge v79.0 ('Funeral Pyres') 64-bit
+Writing library                : libebml v1.4.4 + libmatroska v1.7.1
+ISRC                           : USUG12607378
+Copyright                      : ℗ 2026 REIBIES, LLC, under exclusive license to Republic Records, a division of UMG Recordings, Inc.
+Cover                          : Yes
+Cover description              : cover.jpg
+Cover type                     : Cover
+Comment                        : Two versions of the song, both lined up with the video. 2LOUD (single version, the one in the video): the official Dolby Atmos mix (Apple Music delivery), the original E-AC-3 JOC stream untouched and only shifted, plus the lossless single (16-bit, 44.1 kHz, unchanged), which is the exact mix in the video. 2LOUD(ER) (from the 2LOUD(ER) EP, a different mix with the same timing): its own Dolby Atmos stream, untouched, and its lossless version as PCM. The video's sound is the song itself from start to end, so nothing was added. Video: the Apple Music video (1920x1080 H.264, 29.97 fps), unchanged. English lyrics from the single's synced lyrics, timed to the video.
+Attachments                    : cover.jpg / album_cover.jpg
+ACTOR                          : REI AMI
+ALBUM                          : 2LOUD - Single
+ALBUM_ARTIST                   : REI AMI
+ARTIST                         : REI AMI
+COMPOSER                       : Sarah Yeeun Lee, Christian Waite, Lennard Oestmann, Pio Molina &amp; Maia Kelly
+GENRE                          : Pop
+LABEL                          : Republic Records
+
+Video
+ID                             : 1
+Format                         : AVC
+Format/Info                    : Advanced Video Codec
+Format profile                 : High@L4
+Format settings                : CABAC / 4 Ref Frames
+Format settings, CABAC         : Yes
+Format settings, Reference fra : 4 frames
+Format settings, Slice count   : 8 slices per frame
+Codec ID                       : V_MPEG4/ISO/AVC
+Duration                       : 2 min 30 s
+Bit rate                       : 9 817 kb/s
+Width                          : 1 920 pixels
+Height                         : 1 080 pixels
+Display aspect ratio           : 16:9
+Frame rate mode                : Constant
+Frame rate                     : 29.970 (30000/1001) FPS
+Color space                    : YUV
+Chroma subsampling             : 4:2:0 (Type 2)
+Bit depth                      : 8 bits
+Scan type                      : Progressive
+Bits/(Pixel*Frame)             : 0.158
+Stream size                    : 177 MiB (65%)
+Title                          : H.264 SDR
+Default                        : Yes
+Forced                         : No
+Color range                    : Limited
+Color primaries                : BT.709
+Transfer characteristics       : BT.709
+Matrix coefficients            : BT.709
+
+Audio #1
+ID                             : 2
+Format                         : PCM
+Format settings                : Little / Signed
+Codec ID                       : A_PCM/INT/LIT
+Duration                       : 2 min 30 s
+Bit rate mode                  : Constant
+Bit rate                       : 1 411.2 kb/s
+Channel(s)                     : 2 channels
+Sampling rate                  : 44.1 kHz
+Frame rate                     : 25.002 FPS (1764 SPF)
+Bit depth                      : 16 bits
+Stream size                    : 25.4 MiB (9%)
+Title                          : Stereo PCM - 2LOUD (single version, 16-bit, 44.1 kHz)
+Language                       : English
+Default                        : No
+Forced                         : No
+
+Audio #2
+ID                             : 3
+Format                         : E-AC-3 JOC
+Format/Info                    : Enhanced AC-3 with Joint Object Coding
+Commercial name                : Dolby Digital Plus with Dolby Atmos
+Codec ID                       : A_EAC3
+Duration                       : 2 min 31 s
+Bit rate mode                  : Constant
+Bit rate                       : 768 kb/s
+Channel(s)                     : 6 channels
+Channel layout                 : L R C LFE Ls Rs
+Sampling rate                  : 48.0 kHz
+Frame rate                     : 31.250 FPS (1536 SPF)
+Compression mode               : Lossy
+Delay relative to video        : 8 ms
+Stream size                    : 13.8 MiB (5%)
+Title                          : Dolby Atmos - 2LOUD (single version, E-AC-3 JOC, 768 kb/s)
+Language                       : English
+Service kind                   : Complete Main
+Default                        : Yes
+Forced                         : No
+Complexity index               : 16
+Number of dynamic objects      : 15
+Bed channel count              : 1 channel
+Bed channel configuration      : LFE
+Dialog Normalization           : -18 dB
+compr                          : -0.28 dB
+dmixmod                        : Lo/Ro
+ltrtcmixlev                    : -3.0 dB
+ltrtsurmixlev                  : -3.0 dB
+lorocmixlev                    : -3.0 dB
+lorosurmixlev                  : -3.0 dB
+dialnorm_Average               : -18 dB
+dialnorm_Minimum               : -18 dB
+dialnorm_Maximum               : -18 dB
+
+Audio #3
+ID                             : 4
+Format                         : E-AC-3 JOC
+Format/Info                    : Enhanced AC-3 with Joint Object Coding
+Commercial name                : Dolby Digital Plus with Dolby Atmos
+Codec ID                       : A_EAC3
+Duration                       : 2 min 31 s
+Bit rate mode                  : Constant
+Bit rate                       : 768 kb/s
+Channel(s)                     : 6 channels
+Channel layout                 : L R C LFE Ls Rs
+Sampling rate                  : 48.0 kHz
+Frame rate                     : 31.250 FPS (1536 SPF)
+Compression mode               : Lossy
+Delay relative to video        : 14 ms
+Stream size                    : 13.8 MiB (5%)
+Title                          : Dolby Atmos - 2LOUD(ER) (EP version, E-AC-3 JOC, 768 kb/s)
+Language                       : English
+Service kind                   : Complete Main
+Default                        : No
+Forced                         : No
+Complexity index               : 16
+Number of dynamic objects      : 15
+Bed channel count              : 1 channel
+Bed channel configuration      : LFE
+Dialog Normalization           : -18 dB
+compr                          : 10.56 dB
+dmixmod                        : Lo/Ro
+ltrtcmixlev                    : -3.0 dB
+ltrtsurmixlev                  : -3.0 dB
+lorocmixlev                    : -3.0 dB
+lorosurmixlev                  : -3.0 dB
+dialnorm_Average               : -18 dB
+dialnorm_Minimum               : -18 dB
+dialnorm_Maximum               : -18 dB
+
+Audio #4
+ID                             : 5
+Format                         : PCM
+Format settings                : Little / Signed
+Codec ID                       : A_PCM/INT/LIT
+Duration                       : 2 min 30 s
+Bit rate mode                  : Constant
+Bit rate                       : 1 411.2 kb/s
+Channel(s)                     : 2 channels
+Sampling rate                  : 44.1 kHz
+Frame rate                     : 25.002 FPS (1764 SPF)
+Bit depth                      : 16 bits
+Stream size                    : 25.4 MiB (9%)
+Title                          : Stereo PCM - 2LOUD(ER) (EP version, 16-bit, 44.1 kHz)
+Language                       : English
+Default                        : No
+Forced                         : No
+
+Text
+ID                             : 6
+Format                         : UTF-8
+Codec ID                       : S_TEXT/UTF8
+Codec ID/Info                  : UTF-8 Plain Text
+Duration                       : 2 min 29 s
+Bit rate                       : 84 b/s
+Frame rate                     : 0.442 FPS
+Count of elements              : 66
+Stream size                    : 1.55 KiB (0%)
+Title                          : English (Lyrics)
+Language                       : English
+Default                        : No
+Forced                         : No
+
+Image
+Type                           : Cover
+Title                          : cover.jpg
+Format                         : JPEG
+Muxing mode                    : Attachment
+Width                          : 1 904 pixels
+Height                         : 1 072 pixels
+Color space                    : YUV
+Bit depth                      : 8 bits
+Compression mode               : Lossy
+Stream size                    : 472 KiB (0%)
+</pre>
+</div></div>
+</div><br />
+
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must reply before you can see the hidden data contained here.</blockquote>
+</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[c00lerthanu]]></author>
+                <pubDate>Sat, 12 Dec 2026 01:49:32 +0800</pubDate>
+                </item>
+<item>
+                <title><![CDATA[【Singles (lossless)】FLAC - Mariah Carey Featuring Bone Thugs-N-Harmony – Breakdown US Promo CD CSK 3996]]></title>
+                <link><![CDATA[https://sharemania.us/threads/mariah-carey-featuring-bone-thugs-n-harmony-%E2%80%93-breakdown-us-promo-cd-csk-3996.316195/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					The US Promo CD for Breakdown.<br />
+<br />
+<img src="https://i.discogs.com/o7TL3jxC1Gn3oYcqMNooMhgfFIS8Jcs-F5MXMpKiKzI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODg3/MjQtMTQ1MjIwMTEz/OC05NDAyLmpwZWc.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.discogs.com/o7TL3jxC1Gn3oYcqMNooMhgfFIS8Jcs-F5MXMpKiKzI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODg3/MjQtMTQ1MjIwMTEz/OC05NDAyLmpwZWc.jpeg" /> <br />
+<img src="https://i.discogs.com/kQuRqfsKPxMGwTMYrFRWaVBrBb7RU2bDjRUcUv4CiPA/rs:fit/g:sm/q:90/h:578/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODg3/MjQtMTI0MzQ0MzU1/Ni5qcGVn.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.discogs.com/kQuRqfsKPxMGwTMYrFRWaVBrBb7RU2bDjRUcUv4CiPA/rs:fit/g:sm/q:90/h:578/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODg3/MjQtMTI0MzQ0MzU1/Ni5qcGVn.jpeg" /> <br />
+<img src="https://i.discogs.com/9TqfYYxfqkaCZZyhXYjsyOG-kXqkLbPEd08s0nzBskA/rs:fit/g:sm/q:90/h:589/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODg3/MjQtMTI0MzQ0MzY2/OC5qcGVn.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.discogs.com/9TqfYYxfqkaCZZyhXYjsyOG-kXqkLbPEd08s0nzBskA/rs:fit/g:sm/q:90/h:589/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODg3/MjQtMTI0MzQ0MzY2/OC5qcGVn.jpeg" /> <br />
+<img src="https://i.discogs.com/36duv6jM02M9OomuOSHfDXEzVZaGGuAWwKgcO6IQ4M4/rs:fit/g:sm/q:90/h:467/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODg3/MjQtMTQ1MjIwMTE1/My0xNDkyLmpwZWc.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.discogs.com/36duv6jM02M9OomuOSHfDXEzVZaGGuAWwKgcO6IQ4M4/rs:fit/g:sm/q:90/h:467/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODg3/MjQtMTQ1MjIwMTE1/My0xNDkyLmpwZWc.jpeg" /> <br />
+<br />
+Tracklist :<br />
+<br />
+1 Breakdown (The Mo&#039; Thugs Remix) 4:58<br />
+2 Breakdown (Radio Edit) 4:15<br />
+3 Breakdown (Album Version) 4:44<br />
+<br />
+<a href="https://www.discogs.com/release/1788724-Mariah-Carey-Featuring-Bone-Thugs-N-Harmony-Breakdown" target="_blank" class="externalLink" rel="nofollow">https://www.discogs.com/release/1788724-Mariah-Carey-Featuring-Bone-Thugs-N-Harmony-Breakdown</a><br />
+<br />
+Ripped from personal collection, if there are issues with the rip, do let me know. Thank you.<br />
+<br />
+
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must reply before you can see the hidden data contained here.</blockquote>
+</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[deskjet2009]]></author>
+                <pubDate>Sat, 12 Dec 2026 01:49:32 +0800</pubDate>
+                </item>
+<item>
                 <title><![CDATA[【Music Videos】Taylor Swift - The Man (1080p Master HEVC + Dolby Atmos + PCM)]]></title>
                 <link><![CDATA[https://sharemania.us/threads/taylor-swift-the-man-1080p-master-hevc-dolby-atmos-pcm.316192/]]></link>
                 <description><![CDATA[<article>
@@ -3293,115 +3566,5 @@ Download Link:<br />
 			</article>]]></description>
                 <author><![CDATA[moszter]]></author>
                 <pubDate>Fri, 11 Dec 2026 15:17:37 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【Albums (lossless)】FLAC - Noah Kahan - Live From the Great Divide (FLAC 16-24bit)]]></title>
-                <link><![CDATA[https://sharemania.us/threads/noah-kahan-live-from-the-great-divide-flac-16-24bit.316139/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					<img src="https://t2.genius.com/unsafe/430x430/https%3A%2F%2Fimages.genius.com%2Fb670ed1a60b8ceb2c783a1a2980ae561.1000x1000x1.png" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://t2.genius.com/unsafe/430x430/https%3A%2F%2Fimages.genius.com%2Fb670ed1a60b8ceb2c783a1a2980ae561.1000x1000x1.png" /><br />
-<br />
-happy listening!! no metadata that i know of yet<br />
-<br />
-<span style="text-decoration: underline"><i><b>EDIT: in lossless officially, in FLAC + i added metadata. you can finally enjoy it now! lol</b></i></span><br />
-<br />
-
-
-
-
-<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
-	<div class="attribution type">Hidden Content:</div>
-	<blockquote>You must either reply or click 'Like' to see the hidden information contained here.</blockquote>
-</div>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[tobyfox]]></author>
-                <pubDate>Fri, 11 Dec 2026 15:09:19 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【Albums (lossy)】iTunes Plus - Justice – Grand Theft Auto VI: Original Score (iTunes Exclusive) [iTunes Plus AAC M4A]]]></title>
-                <link><![CDATA[https://sharemania.us/threads/justice-%E2%80%93-grand-theft-auto-vi-original-score-itunes-exclusive-itunes-plus-aac-m4a.316146/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					<div style="text-align: center"><b><span style="font-size: 15px"><img src="https://resources.tidal.com/images/913db69b/d07c/4019/9189/12babc7b44ad/1280x1280.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://resources.tidal.com/images/913db69b/d07c/4019/9189/12babc7b44ad/1280x1280.jpg" /> <br />
-Justice – Grand Theft Auto VI: Original Score (iTunes Exclusive)</span></b><br />
-<br />
-<b>Genre</b>: Electronic <br />
-<b>Release Date</b>: 12/11/2026<br />
-<b>Label</b>: ℗ 2026 Take-Two Interactive Software, Inc. under exclusive license to Ed Banger Records / Because Music. Grand Theft Auto VI, R*, and related logos are trademarks of Take-Two Interactive Software, Inc.<br />
-<b>Source</b>: Purchased from iTunes Store <br />
-<br />
-<br />
-<b>Tracklist</b>:<br />
-<b>1</b>. <a href="https://music.apple.com/us/song/starting-from-zero/6827706030" target="_blank" class="externalLink" rel="nofollow">Starting From Zero</a><br />
-<b>2</b>. <a href="https://music.apple.com/us/song/prologue/6827707231" target="_blank" class="externalLink" rel="nofollow">Prologue</a><br />
-<b>3</b>. <a href="https://music.apple.com/us/song/good-cop-bad-cop/6827707232" target="_blank" class="externalLink" rel="nofollow">Good Cop / Bad Cop</a><br />
-<b>4</b>. <a href="https://music.apple.com/us/song/the-nights-coming/6827707233" target="_blank" class="externalLink" rel="nofollow">The Night&#039;s Coming</a><br />
-<b>5</b>. <a href="https://music.apple.com/us/song/wake-up/6827707236" target="_blank" class="externalLink" rel="nofollow">Wake Up</a><br />
-<b>6</b>. <a href="https://music.apple.com/us/song/wheelchair/6827707239" target="_blank" class="externalLink" rel="nofollow">Wheelchair</a><br />
-<b>7</b>. <a href="https://music.apple.com/us/song/ambulance-ride/6827707242" target="_blank" class="externalLink" rel="nofollow">Ambulance Ride</a><br />
-<b>8</b>. <a href="https://music.apple.com/us/song/checked-in/6827707243" target="_blank" class="externalLink" rel="nofollow">Checked In</a><br />
-<b>9</b>. <a href="https://music.apple.com/us/song/checked-out/6827707248" target="_blank" class="externalLink" rel="nofollow">Checked Out</a><br />
-<b>10</b>. <a href="https://music.apple.com/us/song/getaway-driver/6827707251" target="_blank" class="externalLink" rel="nofollow">Getaway Driver</a><br />
-<b>11</b>. <a href="https://music.apple.com/us/song/pineapples/6827707255" target="_blank" class="externalLink" rel="nofollow">Pineapples</a><br />
-<b>12</b>. <a href="https://music.apple.com/us/song/speedboat-sunset/6827707256" target="_blank" class="externalLink" rel="nofollow">Speedboat Sunset</a><br />
-<b>13</b>. <a href="https://music.apple.com/us/song/eyes-down-hands-up-i/6827707473" target="_blank" class="externalLink" rel="nofollow">Eyes Down Hands Up (I)</a><br />
-<b>14</b>. <a href="https://music.apple.com/us/song/eyes-down-hands-up-ii/6827707475" target="_blank" class="externalLink" rel="nofollow">Eyes Down Hands Up (II)</a><br />
-<b>15</b>. <a href="https://music.apple.com/us/song/eyes-down-hands-up-iii/6827707481" target="_blank" class="externalLink" rel="nofollow">Eyes Down Hands Up (III)</a><br />
-<b>16</b>. <a href="https://music.apple.com/us/song/eyes-down-hands-up-iv/6827707483" target="_blank" class="externalLink" rel="nofollow">Eyes Down Hands Up (IV)</a><br />
-<b>17</b>. <a href="https://music.apple.com/us/song/eyes-down-hands-up-v/6827707487" target="_blank" class="externalLink" rel="nofollow">Eyes Down Hands Up (V)</a><br />
-<b>18</b>. <a href="https://music.apple.com/us/song/pusher/6827707488" target="_blank" class="externalLink" rel="nofollow">Pusher</a><br />
-<b>19</b>. <a href="https://music.apple.com/us/song/pilot-pete/6827707493" target="_blank" class="externalLink" rel="nofollow">Pilot Pete</a><br />
-<b>20</b>. <a href="https://music.apple.com/us/song/payday-iv/6827707497" target="_blank" class="externalLink" rel="nofollow">Payday (IV)</a><br />
-<b>21</b>. <a href="https://music.apple.com/us/song/cartel-heist-i/6827707804" target="_blank" class="externalLink" rel="nofollow">Cartel Heist (I)</a><br />
-<b>22</b>. <a href="https://music.apple.com/us/song/cartel-heist-ii/6827707806" target="_blank" class="externalLink" rel="nofollow">Cartel Heist (II)</a><br />
-<b>23</b>. <a href="https://music.apple.com/us/song/party-down/6827707810" target="_blank" class="externalLink" rel="nofollow">Party Down</a><br />
-<b>24</b>. <a href="https://music.apple.com/us/song/from-the-vault/6827707814" target="_blank" class="externalLink" rel="nofollow">From The Vault</a><br />
-<b>25</b>. <a href="https://music.apple.com/us/song/escort/6827707822" target="_blank" class="externalLink" rel="nofollow">Escort</a><br />
-<b>26</b>. <a href="https://music.apple.com/us/song/megamundo/6827707825" target="_blank" class="externalLink" rel="nofollow">Megamundo</a><br />
-<b>27</b>. <a href="https://music.apple.com/us/song/party-hard/6827707827" target="_blank" class="externalLink" rel="nofollow">Party Hard</a><br />
-<b>28</b>. <a href="https://music.apple.com/us/song/kidnap/6827707830" target="_blank" class="externalLink" rel="nofollow">Kidnap</a><br />
-<b>29</b>. <a href="https://music.apple.com/us/song/rafa/6827708101" target="_blank" class="externalLink" rel="nofollow">Rafa</a><br />
-<b>30</b>. <a href="https://music.apple.com/us/song/train-wreck/6827708102" target="_blank" class="externalLink" rel="nofollow">Train Wreck</a><br />
-<b>31</b>. <a href="https://music.apple.com/us/song/the-trauma-room/6827708104" target="_blank" class="externalLink" rel="nofollow">The Trauma Room</a><br />
-<b>32</b>. <a href="https://music.apple.com/us/song/heavy-lifting/6827708107" target="_blank" class="externalLink" rel="nofollow">Heavy Lifting</a><br />
-<b>33</b>. <a href="https://music.apple.com/us/song/security-check/6827708111" target="_blank" class="externalLink" rel="nofollow">Security Check</a><br />
-<b>34</b>. <a href="https://music.apple.com/us/song/vcia-takedown/6827708113" target="_blank" class="externalLink" rel="nofollow">VCIA Takedown</a><br />
-<b>35</b>. <a href="https://music.apple.com/us/song/emergency-landing/6827708114" target="_blank" class="externalLink" rel="nofollow">Emergency Landing</a><br />
-<b>36</b>. <a href="https://music.apple.com/us/song/flower-in-a-hurricane/6827708117" target="_blank" class="externalLink" rel="nofollow">Flower In A Hurricane</a><br />
-<b>37</b>. <a href="https://music.apple.com/us/song/la-mano-de-la-suerte/6827708119" target="_blank" class="externalLink" rel="nofollow">La Mano De La Suerte</a><br />
-<b>38</b>. <a href="https://music.apple.com/us/song/death-ambush/6827708126" target="_blank" class="externalLink" rel="nofollow">Death Ambush</a><br />
-<b>39</b>. <a href="https://music.apple.com/us/song/bird-in-the-hand-i/6827708343" target="_blank" class="externalLink" rel="nofollow">Bird In The Hand (I)</a><br />
-<b>40</b>. <a href="https://music.apple.com/us/song/bird-in-the-hand-ii/6827708346" target="_blank" class="externalLink" rel="nofollow">Bird In The Hand (II)</a><br />
-<b>41</b>. <a href="https://music.apple.com/us/song/bird-in-the-hand-iii/6827708351" target="_blank" class="externalLink" rel="nofollow">Bird In The Hand (III)</a><br />
-<b>42</b>. <a href="https://music.apple.com/us/song/savage-glory/6827708354" target="_blank" class="externalLink" rel="nofollow">Savage Glory</a><br />
-<b>43</b>. <a href="https://music.apple.com/us/song/precinct-i/6827708358" target="_blank" class="externalLink" rel="nofollow">Precinct (I)</a><br />
-<b>44</b>. <a href="https://music.apple.com/us/song/precinct-ii/6827708360" target="_blank" class="externalLink" rel="nofollow">Precinct (II)</a><br />
-<b>45</b>. <a href="https://music.apple.com/us/song/precinct-iii/6827708366" target="_blank" class="externalLink" rel="nofollow">Precinct (III)</a><br />
-<b>46</b>. <a href="https://music.apple.com/us/song/we-run-this-town/6827708368" target="_blank" class="externalLink" rel="nofollow">We Run This Town</a><br />
-<b>47</b>. <a href="https://music.apple.com/us/song/penthouse-i/6827708552" target="_blank" class="externalLink" rel="nofollow">Penthouse (I)</a><br />
-<b>48</b>. <a href="https://music.apple.com/us/song/penthouse-ii/6827708556" target="_blank" class="externalLink" rel="nofollow">Penthouse (II)</a><br />
-<b>49</b>.<a href="https://music.apple.com/us/song/penthouse-iii/6827708558" target="_blank" class="externalLink" rel="nofollow">Penthouse (III)</a><br />
-<b>50</b>. <a href="https://music.apple.com/us/song/penthouse-finale/6827708561" target="_blank" class="externalLink" rel="nofollow">Penthouse (Finale)</a><br />
-<b>51</b>. <a href="https://music.apple.com/us/song/ambulance-ride-extended/6827708562" target="_blank" class="externalLink" rel="nofollow">Ambulance Ride (Extended)</a> <b><span style="color: #ff0000">*</span><br />
-52</b>. <a href="https://music.apple.com/us/song/party-hard-demo/6827708564" target="_blank" class="externalLink" rel="nofollow">Party Hard (Demo)</a> <b><span style="color: #ff0000">*</span></b><br />
-<br />
-<br />
-<span style="font-size: 12px">
-
-
-
-<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
-	<div class="attribution type">Hidden Content:</div>
-	<blockquote>You must either reply or click 'Like' to see the hidden information contained here.</blockquote>
-</div></span>&#8203;</div>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[sunflow3r]]></author>
-                <pubDate>Fri, 11 Dec 2026 14:57:25 +0800</pubDate>
                 </item>
                 </channel></rss>
