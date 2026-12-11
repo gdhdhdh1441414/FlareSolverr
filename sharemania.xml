@@ -7,6 +7,226 @@
  <atom:link href="http://www.gettyimg.com/" rel="self" type="application/rss+xml" />
 
  <item>
+                <title><![CDATA[【Music Videos】Taylor Swift - The Man (1080p Master HEVC + Dolby Atmos + PCM)]]></title>
+                <link><![CDATA[https://sharemania.us/threads/taylor-swift-the-man-1080p-master-hevc-dolby-atmos-pcm.316192/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<img src="https://i.imgur.com/r5t9TeZ.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.imgur.com/r5t9TeZ.jpeg" /> <br />
+<b>Video Source: ProRes Master<br />
+Audio Source: ProRes Master (16-bit PCM), Apple Music (E-AC-3 DD+ Dolby Atmos)</b><br />
+<br />
+
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Media Info</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">
+
+<div class="bbCodeBlock bbCodeCode">
+	<div class="type">Code:</div>
+	<pre>
+General
+Unique ID                      : 292559808805370092032603329363058044953 (0xDC18F839B016B143A5FE51D517A33019)
+Complete name                  : Taylor Swift - The Man (1080p Master HEVC + Dolby Atmos + PCM).mkv
+Format                         : Matroska
+Format version                 : Version 4 / Version 2
+File size                      : 736 MiB
+Duration                       : 4 min 13 s
+Overall bit rate               : 24.3 Mb/s
+Frame rate                     : 23.976 FPS
+Track name                     : Taylor Swift - The Man / The Man
+ContentType                    : Music Video
+Released date                  : 2020-02-27
+Encoded date                   : 2026-12-06 15:55:00 UTC
+Writing application            : mkvmerge v79.0 ('Funeral Pyres') 64-bit
+Writing library                : libebml v1.4.4 + libmatroska v1.7.1
+Copyright                      : © 2020 Taylor Swift
+Cover                          : Yes / Yes
+Cover description              : cover.jpg / album_cover.jpg
+Cover type                     : Cover / Cover
+Comment                        : Official Dolby Atmos mix of the song (Lover), cut to follow the video's own edit and extended to cover the whole video: the title at the start and the closing scene on set plus credits use the video's own sound, laid out around the room (voices and on-screen sounds in front, room sound spread around). Video encoded from the ProRes HQ master; PCM is the master's original stereo audio.
+Attachments                    : cover.jpg / album_cover.jpg
+ACTOR                          : Dominic Toliver
+ALBUM                          : Lover
+ALBUM_ARTIST                   : Taylor Swift
+ARTIST                         : Taylor Swift
+COMPOSER                       : Taylor Swift &amp; Joel Little
+DIRECTOR                       : Taylor Swift
+GENRE                          : Pop
+LABEL                          : Republic Records
+PRODUCER                       : Taylor Swift &amp; Joel Little
+WRITTEN_BY                     : Taylor Swift
+
+Video
+ID                             : 1
+Format                         : HEVC
+Format/Info                    : High Efficiency Video Coding
+Format profile                 : Main 10@L4.1@High
+Codec ID                       : V_MPEGH/ISO/HEVC
+Duration                       : 4 min 13 s
+Bit rate                       : 22.0 Mb/s
+Width                          : 1 920 pixels
+Height                         : 1 080 pixels
+Display aspect ratio           : 16:9
+Frame rate mode                : Constant
+Frame rate                     : 23.976 (24000/1001) FPS
+Color space                    : YUV
+Chroma subsampling             : 4:2:0
+Bit depth                      : 10 bits
+Bits/(Pixel*Frame)             : 0.442
+Stream size                    : 664 MiB (90%)
+Title                          : HEVC 10-bit SDR (from ProRes master)
+Default                        : Yes
+Forced                         : No
+Color range                    : Limited
+Color primaries                : BT.709
+Transfer characteristics       : BT.709
+Matrix coefficients            : BT.709
+
+Audio #1
+ID                             : 2
+Format                         : PCM
+Format settings                : Little / Signed
+Codec ID                       : A_PCM/INT/LIT
+Duration                       : 4 min 13 s
+Bit rate mode                  : Constant
+Bit rate                       : 1 536 kb/s
+Channel(s)                     : 2 channels
+Sampling rate                  : 48.0 kHz
+Frame rate                     : 25.001 FPS (1920 SPF)
+Bit depth                      : 16 bits
+Stream size                    : 46.5 MiB (6%)
+Title                          : Stereo PCM (16-bit, 48 kHz)
+Language                       : English
+Default                        : No
+Forced                         : No
+
+Audio #2
+ID                             : 3
+Format                         : E-AC-3 JOC
+Format/Info                    : Enhanced AC-3 with Joint Object Coding
+Commercial name                : Dolby Digital Plus with Dolby Atmos
+Codec ID                       : A_EAC3
+Duration                       : 4 min 13 s
+Bit rate mode                  : Constant
+Bit rate                       : 768 kb/s
+Channel(s)                     : 6 channels
+Channel layout                 : L R C LFE Ls Rs
+Sampling rate                  : 48.0 kHz
+Frame rate                     : 31.250 FPS (1536 SPF)
+Compression mode               : Lossy
+Delay relative to video        : -5 ms
+Stream size                    : 23.2 MiB (3%)
+Title                          : Dolby Atmos (E-AC-3 JOC, 768 kb/s)
+Language                       : English
+Service kind                   : Complete Main
+Default                        : Yes
+Forced                         : No
+Complexity index               : 12
+Number of dynamic objects      : 0
+Bed channel count              : 12 channels
+Bed channel configuration      : L R C LFE Ls Rs Lb Rb Tfl Tfr Tbl Tbr
+Dialog Normalization           : -19 dB
+compr                          : -0.28 dB
+dmixmod                        : Lo/Ro
+ltrtcmixlev                    : -3.0 dB
+ltrtsurmixlev                  : -3.0 dB
+lorocmixlev                    : -3.0 dB
+lorosurmixlev                  : -3.0 dB
+dialnorm_Average               : -19 dB
+dialnorm_Minimum               : -19 dB
+dialnorm_Maximum               : -19 dB
+
+Text
+ID                             : 4
+Format                         : UTF-8
+Codec ID                       : S_TEXT/UTF8
+Codec ID/Info                  : UTF-8 Plain Text
+Duration                       : 3 min 50 s
+Bit rate                       : 94 b/s
+Frame rate                     : 0.308 FPS
+Count of elements              : 71
+Stream size                    : 2.67 KiB (0%)
+Title                          : English (SDH)
+Language                       : English
+Default                        : No
+Forced                         : No
+
+Image #1
+Type                           : Cover
+Title                          : cover.jpg
+Format                         : JPEG
+Muxing mode                    : Attachment
+Width                          : 1 889 pixels
+Height                         : 1 063 pixels
+Color space                    : YUV
+Chroma subsampling             : 4:4:4
+Bit depth                      : 8 bits
+Compression mode               : Lossy
+Stream size                    : 1.67 MiB (0%)
+
+Image #2
+Type                           : Cover
+Title                          : album_cover.jpg
+Format                         : JPEG
+Muxing mode                    : Attachment
+Width                          : 1 280 pixels
+Height                         : 1 280 pixels
+Color space                    : YUV
+Chroma subsampling             : 4:4:4
+Bit depth                      : 8 bits
+Compression mode               : Lossy
+Stream size                    : 203 KiB (0%)
+</pre>
+</div></div>
+</div><br />
+
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must reply before you can see the hidden data contained here.</blockquote>
+</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[c00lerthanu]]></author>
+                <pubDate>Sat, 12 Dec 2026 01:25:27 +0800</pubDate>
+                </item>
+<item>
+                <title><![CDATA[【HD Live Performances】WEB-RiP - Alan Walker Tomorrowland Thailand (2026) [1080p]]]></title>
+                <link><![CDATA[https://sharemania.us/threads/alan-walker-tomorrowland-thailand-2026-1080p.316193/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<img src="https://i.imgur.com/msYdLQK.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.imgur.com/msYdLQK.jpeg" /> <br />
+<br />
+audio: 2.0 a 128 kbps<br />
+Calidad 1080p<br />
+<br />
+Captura<br />
+<br />
+<img src="https://i.imgur.com/bGIpy0m.png" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.imgur.com/bGIpy0m.png" /> <br />
+<br />
+Descargar: 
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must reply before you can see the hidden data contained here.</blockquote>
+</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[Subtronics]]></author>
+                <pubDate>Sat, 12 Dec 2026 01:25:27 +0800</pubDate>
+                </item>
+<item>
                 <title><![CDATA[【Music Videos】Astrid S - Come First (1080p H.264 + Dolby Atmos + PCM)]]></title>
                 <link><![CDATA[https://sharemania.us/threads/astrid-s-come-first-1080p-h-264-dolby-atmos-pcm.316190/]]></link>
                 <description><![CDATA[<article>
@@ -3183,128 +3403,5 @@ Justice – Grand Theft Auto VI: Original Score (iTunes Exclusive)</span></b><br
 			</article>]]></description>
                 <author><![CDATA[sunflow3r]]></author>
                 <pubDate>Fri, 11 Dec 2026 14:57:25 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【HD Live Performances】WEB-RiP - NBC100 - The Live Celebration [2026-12-10 1080p 59.94 fps IPTV MIFAL]]]></title>
-                <link><![CDATA[https://sharemania.us/threads/nbc100-the-live-celebration-2026-12-10-1080p-59-94-fps-iptv-mifal.316145/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					<img src="https://i.postimg.cc/8T4hNkkp/NBC100-The-Live-Celebration-2026-12-10-IPTV-H264-1080p-DD5-1-MIFAL-mkv-thumbs.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.postimg.cc/8T4hNkkp/NBC100-The-Live-Celebration-2026-12-10-IPTV-H264-1080p-DD5-1-MIFAL-mkv-thumbs.jpg" /><br />
-<ul>
-<li><b>NBC100 - The Live Celebration 2026-12-10 IPTV H264 1080p DD5.1-MIFAL</b></li>
-<li><b>Runtime is 02:10:44</b></li>
-<li><b>Source: IPTV (NBC 11)</b></li>
-</ul>
-
-
-<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
-	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
-		title="Click to reveal or hide spoiler"
-		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">MediaInfo</span></span></button>
-	<div class="SpoilerTarget bbCodeSpoilerText">Complete name                  : W:\VIASAT\1\3\NBC100 - The Live Celebration 2026-12-10 IPTV H264 1080p DD5.1-MIFAL.mkv<br />
-Format                         : Matroska<br />
-Format version                 : Version 4<br />
-File size                      : 4.78 GiB<br />
-Duration                       : 2 h 10 min<br />
-Overall bit rate mode          : Variable<br />
-Overall bit rate               : 5 232 kb/s<br />
-Frame rate                     : 59.940 FPS<br />
-Encoded date                   : 2026-12-11 04:59:01 UTC<br />
-Writing application            : mkvmerge v25.0.0 (&#039;Prog Noir&#039;) 64-bit<br />
-Writing library                : libebml v1.3.6 + libmatroska v1.4.9<br />
-Video<br />
-ID                             : 1<br />
-Format                         : AVC<br />
-Format/Info                    : Advanced Video Codec<br />
-Format profile                 : High@L4.2<br />
-Format settings                : CABAC / 4 Ref Frames<br />
-Format settings, CABAC         : Yes<br />
-Format settings, Reference fra : 4 frames<br />
-Codec ID                       : V_MPEG4/ISO/AVC<br />
-Duration                       : 2 h 10 min<br />
-Bit rate mode                  : Variable<br />
-Bit rate                       : 4 845 kb/s<br />
-Maximum bit rate               : 7 200 kb/s<br />
-Width                          : 1 920 pixels<br />
-Height                         : 1 080 pixels<br />
-Display aspect ratio           : 16:9<br />
-Active Format Description      : Full frame 16:9 image<br />
-Frame rate mode                : Constant<br />
-Frame rate                     : 59.940 (60000/1001) FPS<br />
-Standard                       : Component<br />
-Color space                    : YUV<br />
-Chroma subsampling             : 4:2:0<br />
-Bit depth                      : 8 bits<br />
-Scan type                      : Progressive<br />
-Bits/(Pixel*Frame)             : 0.039<br />
-Stream size                    : 4.42 GiB (93%)<br />
-Default                        : Yes<br />
-Forced                         : No<br />
-Color range                    : Limited<br />
-Color primaries                : BT.709<br />
-Transfer characteristics       : BT.709<br />
-Matrix coefficients            : BT.709<br />
-Audio<br />
-ID                             : 2<br />
-Format                         : AC-3<br />
-Format/Info                    : Audio Coding 3<br />
-Commercial name                : Dolby Digital<br />
-Codec ID                       : A_AC3<br />
-Duration                       : 2 h 10 min<br />
-Bit rate mode                  : Constant<br />
-Bit rate                       : 384 kb/s<br />
-Channel(s)                     : 6 channels<br />
-Channel layout                 : L R C LFE Ls Rs<br />
-Sampling rate                  : 48.0 kHz<br />
-Frame rate                     : 31.250 FPS (1536 SPF)<br />
-Compression mode               : Lossy<br />
-Stream size                    : 359 MiB (7%)<br />
-Language                       : English<br />
-Service kind                   : Complete Main<br />
-Default                        : Yes<br />
-Forced                         : No<br />
-Dialog Normalization           : -24 dB<br />
-compr                          : 4.54 dB<br />
-dynrng                         : 4.54 dB<br />
-cmixlev                        : -3.0 dB<br />
-surmixlev                      : -3 dB<br />
-ltrtcmixlev                    : -3.0 dB<br />
-ltrtsurmixlev                  : -3.0 dB<br />
-lorocmixlev                    : -3.0 dB<br />
-lorosurmixlev                  : -3.0 dB<br />
-dialnorm_Average               : -24 dB<br />
-dialnorm_Minimum               : -24 dB<br />
-dialnorm_Maximum               : -24 dB</div>
-</div>
-
-
-
-<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
-	<div class="attribution type">Hidden Content:</div>
-	<blockquote>You must either reply or click 'Like' to see the hidden information contained here.</blockquote>
-</div>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[gcnet2]]></author>
-                <pubDate>Fri, 11 Dec 2026 14:33:23 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【Requests】[REQ AUD] - Ludacris - Splash Waterfalls (Whatever You Want Remix) (Promo CD) (2004)]]></title>
-                <link><![CDATA[https://sharemania.us/threads/ludacris-splash-waterfalls-whatever-you-want-remix-promo-cd-2004.316144/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					Anyone have the promo CD to this classic? Remixed radio version included? This remix isn&#039;t available on streaming! FLAC/MP3 320 kbps will be appreciated!<br />
-<br />
-<a href="https://www.discogs.com/release/323318-Ludacris-Feat-Raphael-Saadiq-Splash-Waterfalls-Whatever-You-Want-Remix?srsltid=AY6E963QADQDYnTK3KVRh0Hl0PhI-kcnDnMCODQo3kA7qOI0qTlxeVMb" target="_blank" class="externalLink" rel="nofollow">https://www.discogs.com/release/323...DYnTK3KVRh0Hl0PhI-kcnDnMCODQo3kA7qOI0qTlxeVMb</a><br />
-<br />
-<img src="https://i.discogs.com/xpkBl3PXvrO8lR8xEaBSTvuODcv6x1V8zQ7RDFw-w3s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMzMx/OC0xNTg4MzAxNjMy/LTE1MzQuanBlZw.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.discogs.com/xpkBl3PXvrO8lR8xEaBSTvuODcv6x1V8zQ7RDFw-w3s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMzMx/OC0xNTg4MzAxNjMy/LTE1MzQuanBlZw.jpeg" />
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[Raferz]]></author>
-                <pubDate>Fri, 11 Dec 2026 14:25:24 +0800</pubDate>
                 </item>
                 </channel></rss>
