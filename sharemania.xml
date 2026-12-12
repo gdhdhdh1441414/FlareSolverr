@@ -7,6 +7,211 @@
  <atom:link href="http://www.gettyimg.com/" rel="self" type="application/rss+xml" />
 
  <item>
+                <title><![CDATA[【Music Videos】Tate McRae - Just Keep Watching (From F1® The Movie) (1080p H.264 + Dolby Atmos + PCM)]]></title>
+                <link><![CDATA[https://sharemania.us/threads/tate-mcrae-just-keep-watching-from-f1%C2%AE-the-movie-1080p-h-264-dolby-atmos-pcm.316323/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<img src="https://i.imgur.com/kj9nkyk.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.imgur.com/kj9nkyk.jpeg" /> <br />
+<b>Video Source: Apple Music<br />
+Audio Source: Amazon Music (24-bit PCM), Apple Music (E-AC-3 DD+ Dolby Atmos)</b><br />
+<br />
+
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Media Info</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">
+
+<div class="bbCodeBlock bbCodeCode">
+	<div class="type">Code:</div>
+	<pre>
+General
+Unique ID                      : 82041411789564656306964267170107608492 (0x3DB899E5EB374760ECEAA7B6EA5DCDAC)
+Complete name                  : Tate McRae - Just Keep Watching (From F1® The Movie) (1080p H.264 + Dolby Atmos + PCM).mkv
+Format                         : Matroska
+Format version                 : Version 4 / Version 2
+File size                      : 250 MiB
+Duration                       : 2 min 28 s
+Overall bit rate               : 14.1 Mb/s
+Frame rate                     : 24.000 FPS
+Track name                     : Tate McRae - Just Keep Watching (From F1® The Movie) / Just Keep Watching (From F1® The Movie)
+ContentType                    : Music Video
+Released date                  : 2025-05-30
+Encoded date                   : 2026-12-12 17:44:01 UTC
+Writing application            : mkvmerge v79.0 ('Funeral Pyres') 64-bit
+Writing library                : libebml v1.4.4 + libmatroska v1.7.1
+ISRC                           : USAT22503496
+Copyright                      : ℗ 2025 RCA Records under exclusive license to Atlantic Recording Corporation &amp; Apple Video Programming LLC
+Cover                          : Yes / Yes
+Cover description              : cover.png / album_cover.jpg
+Cover type                     : Cover / Cover
+Comment                        : Official Dolby Atmos mix of the song, extended to cover the whole video: the three short sounds of the title animation at the start are laid in front, at the same level against the song as in the video, and from 0:03 the Atmos mix runs untouched to the end. Under the song the video has no sounds of its own, so nothing is added there. Video: the Apple Music video (1920x1080 H.264), not re-encoded, but played at its original 24 fps instead of 23.976 - the Apple file runs the whole video, song included, 0.1% slow - so the audio tracks play the song at its real speed. Stereo: the lossless single (24-bit 48 kHz, bit-exact) with the title sounds in front of it. English lyrics from the single's synced lyrics, timed to the video.
+Attachments                    : cover.png / album_cover.jpg
+ACTOR                          : Tate McRae
+ALBUM                          : Just Keep Watching (From F1® The Movie) - Single
+ALBUM_ARTIST                   : Tate McRae
+ARTIST                         : Tate McRae
+COMPOSER                       : Amy Allen, Ryan Tedder, Tate McRae &amp; Tyler Spry
+DIRECTOR                       : Bardia Zeinali
+EDITED_BY                      : William Town
+GENRE                          : Pop
+LABEL                          : Atlantic Records
+PRODUCER                       : Ryan Tedder &amp; Tyler Spry
+
+Video
+ID                             : 1
+Format                         : AVC
+Format/Info                    : Advanced Video Codec
+Format profile                 : High@L4
+Format settings                : CABAC / 4 Ref Frames
+Format settings, CABAC         : Yes
+Format settings, Reference fra : 4 frames
+Format settings, Slice count   : 8 slices per frame
+Codec ID                       : V_MPEG4/ISO/AVC
+Duration                       : 2 min 28 s
+Bit rate                       : 10.1 Mb/s
+Width                          : 1 920 pixels
+Height                         : 1 080 pixels
+Display aspect ratio           : 16:9
+Frame rate mode                : Constant
+Frame rate                     : 24.000 FPS
+Color space                    : YUV
+Chroma subsampling             : 4:2:0 (Type 2)
+Bit depth                      : 8 bits
+Scan type                      : Progressive
+Bits/(Pixel*Frame)             : 0.202
+Stream size                    : 178 MiB (71%)
+Title                          : H.264 SDR (24 fps, original speed)
+Default                        : Yes
+Forced                         : No
+Color range                    : Limited
+Color primaries                : BT.709
+Transfer characteristics       : BT.709
+Matrix coefficients            : BT.709
+
+Audio #1
+ID                             : 2
+Format                         : PCM
+Format settings                : Little / Signed
+Codec ID                       : A_PCM/INT/LIT
+Duration                       : 2 min 28 s
+Bit rate mode                  : Constant
+Bit rate                       : 2 304 kb/s
+Channel(s)                     : 2 channels
+Sampling rate                  : 48.0 kHz
+Frame rate                     : 25.002 FPS (1920 SPF)
+Bit depth                      : 24 bits
+Stream size                    : 40.8 MiB (16%)
+Title                          : Stereo PCM (24-bit, 48 kHz)
+Language                       : English
+Default                        : No
+Forced                         : No
+
+Audio #2
+ID                             : 3
+Format                         : E-AC-3 JOC
+Format/Info                    : Enhanced AC-3 with Joint Object Coding
+Commercial name                : Dolby Digital Plus with Dolby Atmos
+Codec ID                       : A_EAC3
+Duration                       : 2 min 28 s
+Bit rate mode                  : Constant
+Bit rate                       : 768 kb/s
+Channel(s)                     : 6 channels
+Channel layout                 : L R C LFE Ls Rs
+Sampling rate                  : 48.0 kHz
+Frame rate                     : 31.250 FPS (1536 SPF)
+Compression mode               : Lossy
+Delay relative to video        : -5 ms
+Stream size                    : 13.6 MiB (5%)
+Title                          : Dolby Atmos (E-AC-3 JOC, 768 kb/s)
+Language                       : English
+Service kind                   : Complete Main
+Default                        : Yes
+Forced                         : No
+Complexity index               : 12
+Number of dynamic objects      : 0
+Bed channel count              : 12 channels
+Bed channel configuration      : L R C LFE Ls Rs Lb Rb Tfl Tfr Tbl Tbr
+Dialog Normalization           : -19 dB
+compr                          : -0.28 dB
+dmixmod                        : Lo/Ro
+ltrtcmixlev                    : -3.0 dB
+ltrtsurmixlev                  : -3.0 dB
+lorocmixlev                    : -3.0 dB
+lorosurmixlev                  : -3.0 dB
+dialnorm_Average               : -19 dB
+dialnorm_Minimum               : -19 dB
+dialnorm_Maximum               : -19 dB
+
+Text
+ID                             : 4
+Format                         : UTF-8
+Codec ID                       : S_TEXT/UTF8
+Codec ID/Info                  : UTF-8 Plain Text
+Duration                       : 2 min 16 s
+Bit rate                       : 114 b/s
+Frame rate                     : 0.416 FPS
+Count of elements              : 57
+Stream size                    : 1.92 KiB (0%)
+Title                          : English (Lyrics)
+Language                       : English
+Default                        : No
+Forced                         : No
+
+Image #1
+Type                           : Cover
+Title                          : cover.png
+Format                         : PNG
+Format/Info                    : Portable Network Graphic
+Compression                    : Deflate
+Format settings                : Linear
+Muxing mode                    : Attachment
+Width                          : 1 920 pixels
+Height                         : 1 080 pixels
+Display aspect ratio           : 16:9
+Color space                    : RGB
+Bit depth                      : 8 bits
+Compression mode               : Lossless
+Stream size                    : 2.09 MiB (1%)
+Color range                    : Full
+Color primaries                : BT.709
+Transfer characteristics       : BT.709
+Matrix coefficients            : Identity
+Gamma                          : 0.510
+
+Image #2
+Type                           : Cover
+Title                          : album_cover.jpg
+Format                         : JPEG
+Muxing mode                    : Attachment
+Width                          : 3 000 pixels
+Height                         : 3 000 pixels
+Color space                    : YUV
+Chroma subsampling             : 4:4:4
+Bit depth                      : 8 bits
+Compression mode               : Lossy
+Stream size                    : 15.6 MiB (6%)
+</pre>
+</div></div>
+</div><br />
+
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must reply before you can see the hidden data contained here.</blockquote>
+</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[c00lerthanu]]></author>
+                <pubDate>Sun, 13 Dec 2026 06:33:30 +0800</pubDate>
+                </item>
+<item>
                 <title><![CDATA[【Requests】[REQ VID] - Fear Street Trilogy in 4K?]]></title>
                 <link><![CDATA[https://sharemania.us/threads/fear-street-trilogy-in-4k.316322/]]></link>
                 <description><![CDATA[<article>
@@ -1607,88 +1812,5 @@ DISC 1 (CD 25) — POLICY OF TRUTH</b><br />
 			</article>]]></description>
                 <author><![CDATA[repeathistory]]></author>
                 <pubDate>Sat, 12 Dec 2026 21:25:26 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【Singles (lossless)】ALAC - Depche Mode — DMBX5: SINGLES 25–30]]></title>
-                <link><![CDATA[https://sharemania.us/threads/depche-mode-%E2%80%94-dmbx5-singles-25%E2%80%9330.316274/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					<b><a href="https://ibb.co/RTWGFm6W" target="_blank" class="externalLink" rel="nofollow"><img src="https://i.ibb.co/RTWGFm6W/5.webp" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.ibb.co/RTWGFm6W/5.webp" /></a><br />
-<br />
-DISC 1 (CD 25) — POLICY OF TRUTH</b><br />
-01. Policy of Truth (7&quot; Version)<br />
-02. Kaleid (7&quot; Version)<br />
-03. Policy of Truth (Beat Box)<br />
-04. Policy of Truth (Capitol Mix)<br />
-05. Kaleid (When Worlds Mix)<br />
-06. Policy of Truth (Trancentral Mix)<br />
-07. Kaleid (Remix)<br />
-08. Policy of Truth (Pavlov&#039;s Dub)<br />
-<br />
-<b>DISC 2 (CD 26) — WORLD IN MY EYES</b><br />
-01. World in My Eyes (7&quot; Version)<br />
-02. Happiest Girl (Jack Mix)<br />
-03. Sea of Sin (Tonal Mix)<br />
-04. World in My Eyes (Oil Tank Mix)<br />
-05. Happiest Girl (Kiss-A-Mix)<br />
-06. Sea of Sin (Sensoria)<br />
-07. World in My Eyes (Dub in My Eyes)<br />
-08. World in My Eyes (Mode to Joy)<br />
-09. Happiest Girl (The Pulsating Orbital Mix)<br />
-10. World in My Eyes (Mayhem Mode)<br />
-11. Happiest Girl (The Pulsating Orbital Vocal Mix)<br />
-<br />
-<b>DISC 3 (CD 27) — I FEEL YOU</b><br />
-01. I Feel You (Seven Inch Mix)<br />
-02. One Caress<br />
-03. I Feel You (Throb Mix)<br />
-04. I Feel You (Babylon Mix)<br />
-05. I Feel You (Life&#039;s Too Short Mix)<br />
-06. I Feel You (Swamp Mix)<br />
-07. I Feel You (Renegade Soundwave Afghan Surgery Mix)<br />
-08. I Feel You (Helmet at the Helm Mix)<br />
-<br />
-<b>DISC 4 (CD 28) — WALKING IN MY SHOES</b><br />
-01. Walking in My Shoes (Seven Inch Mix)<br />
-02. My Joy (Seven Inch Mix)<br />
-03. Walking in My Shoes (Grungy Gonads Mix)<br />
-04. My Joy (Slow Slide Mix)<br />
-05. Walking in My Shoes (Extended Twelve Inch Mix)<br />
-06. Walking in My Shoes (Random Carpet Mix)<br />
-07. Walking in My Shoes (Anandamidic Mix)<br />
-08. Walking in My Shoes (Ambient Whale Mix)<br />
-<br />
-<b>DISC 5 (CD 29) — CONDEMNATION</b><br />
-01. Condemnation (Paris Mix)<br />
-02. Death&#039;s Door (Jazz Mix)<br />
-03. Rush (Spiritual Guidance Mix)<br />
-04. Rush (Amylnitrate Mix – Instrumental)<br />
-05. Rush (Wild Planet Mix – Vocal)<br />
-06. Condemnation (Live at the Forum, Milan, 1993)<br />
-07. Personal Jesus (Live at the Forum, Milan, 1993)<br />
-08. Enjoy the Silence (Live at the Forum, Milan, 1993)<br />
-09. Halo (Live at the Forum, Milan, 1993)<br />
-<br />
-<b>DISC 6 (CD 30) — IN YOUR ROOM</b><br />
-01. In Your Room (Zephyr Mix)<br />
-02. Higher Love (Adrenaline Mix – Edit)<br />
-03. In Your Room (Apex Mix)<br />
-04. In Your Room (The Jeep Rock Mix)<br />
-05. Higher Love (Adrenaline Mix)<br />
-06. In Your Room (Extended Zephyr Mix)<br />
-07. In Your Room (Live in Liévin)<br />
-08. Policy of Truth (Live in Liévin)<br />
-09. World in My Eyes (Live in Liévin)<br />
-10. Fly on the Windscreen (Live in Liévin)<br />
-11. Never Let Me Down Again (Live in Liévin)<br />
-12. Death&#039;s Door (Live in Liévin)<br />
-<br />
-<a href="https://mega.nz/file/W4lk2YaI#wAczXbmqqpVcV-DUAMdsH58GRHDbnz1kD7Sbzc4arDM" target="_blank" class="externalLink" rel="nofollow">Download</a>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[repeathistory]]></author>
-                <pubDate>Sat, 12 Dec 2026 21:17:24 +0800</pubDate>
                 </item>
                 </channel></rss>
