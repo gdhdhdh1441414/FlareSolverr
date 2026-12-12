@@ -7,6 +7,347 @@
  <atom:link href="http://www.gettyimg.com/" rel="self" type="application/rss+xml" />
 
  <item>
+                <title><![CDATA[【Music Videos】Ariana Grande - Break Free (feat. Zedd) (1080p Master HEVC + Dolby Atmos + PCM)]]></title>
+                <link><![CDATA[https://sharemania.us/threads/ariana-grande-break-free-feat-zedd-1080p-master-hevc-dolby-atmos-pcm.316229/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<img src="https://i.imgur.com/mGKM4zm.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.imgur.com/mGKM4zm.jpeg" /> <br />
+<b>Video Source: ProRes Master<br />
+Audio Source: ProRes Master (24-bit PCM), Apple Music (E-AC-3 DD+ Dolby Atmos)<br />
+</b><br />
+
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Media Info</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">
+
+<div class="bbCodeBlock bbCodeCode">
+	<div class="type">Code:</div>
+	<pre>
+General
+Unique ID                      : 321274426907865794039872368172867426399 (0xF1B33433C227582CF9AEA597A69A985F)
+Complete name                  : Ariana Grande - Break Free (feat. Zedd) (1080p Master HEVC + Dolby Atmos + PCM).mkv
+Format                         : Matroska
+Format version                 : Version 4 / Version 2
+File size                      : 616 MiB
+Duration                       : 4 min 7 s
+Overall bit rate               : 20.8 Mb/s
+Frame rate                     : 23.976 FPS
+Track name                     : Ariana Grande - Break Free (feat. Zedd) / Break Free (feat. Zedd)
+ContentType                    : Music Video
+Released date                  : 2014-08-12
+Encoded date                   : 2026-12-12 00:43:49 UTC
+Writing application            : mkvmerge v79.0 ('Funeral Pyres') 64-bit
+Writing library                : libebml v1.4.4 + libmatroska v1.7.1
+Copyright                      : © 2014 Republic Records, a Division of UMG Recordings, Inc.
+Cover                          : Yes / Yes
+Cover description              : cover.png / album_cover.jpg
+Cover type                     : Cover / Cover
+Comment                        : Official Dolby Atmos mix of the song, extended to cover the whole video: the opening crawl and its voice-over are laid out from the video's own sound, and the video's own sound effects under the song (blasts, the spaceship, the ending) are added only where they occur; everywhere else the Atmos mix plays untouched. Video: the ProRes 422 HQ master, encoded to HEVC 10-bit (visually lossless), letterboxed as released; stereo: the master's own 16-bit PCM. English lyrics from the album's synced lyrics, timed to the video.
+Attachments                    : cover.png / album_cover.jpg
+ACTOR                          : Zedd
+ALBUM                          : My Everything
+ALBUM_ARTIST                   : Ariana Grande
+ARTIST                         : Ariana Grande feat. Zedd
+COMPOSER                       : Max Martin, Savan Kotecha &amp; Anton Zaslavski (Zedd)
+DIRECTOR                       : Chris Marrs Piliero
+GENRE                          : Pop
+LABEL                          : Republic Records
+PRODUCER                       : Jeremy Sullivan
+PRODUCTION_STUDIO              : DNA
+
+Video
+ID                             : 1
+Format                         : HEVC
+Format/Info                    : High Efficiency Video Coding
+Format profile                 : Main 10@L4.1@High
+Codec ID                       : V_MPEGH/ISO/HEVC
+Duration                       : 4 min 7 s
+Bit rate                       : 18.5 Mb/s
+Width                          : 1 920 pixels
+Height                         : 1 080 pixels
+Display aspect ratio           : 16:9
+Frame rate mode                : Constant
+Frame rate                     : 23.976 (23976/1000) FPS
+Color space                    : YUV
+Chroma subsampling             : 4:2:0
+Bit depth                      : 10 bits
+Bits/(Pixel*Frame)             : 0.372
+Stream size                    : 546 MiB (89%)
+Title                          : HEVC 10-bit SDR (from ProRes master)
+Default                        : Yes
+Forced                         : No
+Color range                    : Limited
+Color primaries                : BT.709
+Transfer characteristics       : BT.709
+Matrix coefficients            : BT.709
+
+Audio #1
+ID                             : 2
+Format                         : PCM
+Format settings                : Little / Signed
+Codec ID                       : A_PCM/INT/LIT
+Duration                       : 4 min 7 s
+Bit rate mode                  : Constant
+Bit rate                       : 1 536 kb/s
+Channel(s)                     : 2 channels
+Sampling rate                  : 48.0 kHz
+Frame rate                     : 25.001 FPS (1920 SPF)
+Bit depth                      : 16 bits
+Stream size                    : 45.4 MiB (7%)
+Title                          : Stereo PCM (16-bit, 48 kHz)
+Language                       : English
+Default                        : No
+Forced                         : No
+
+Audio #2
+ID                             : 3
+Format                         : E-AC-3 JOC
+Format/Info                    : Enhanced AC-3 with Joint Object Coding
+Commercial name                : Dolby Digital Plus with Dolby Atmos
+Codec ID                       : A_EAC3
+Duration                       : 4 min 7 s
+Bit rate mode                  : Constant
+Bit rate                       : 768 kb/s
+Channel(s)                     : 6 channels
+Channel layout                 : L R C LFE Ls Rs
+Sampling rate                  : 48.0 kHz
+Frame rate                     : 31.250 FPS (1536 SPF)
+Compression mode               : Lossy
+Delay relative to video        : -5 ms
+Stream size                    : 22.7 MiB (4%)
+Title                          : Dolby Atmos (E-AC-3 JOC, 768 kb/s)
+Language                       : English
+Service kind                   : Complete Main
+Default                        : Yes
+Forced                         : No
+Complexity index               : 12
+Number of dynamic objects      : 0
+Bed channel count              : 12 channels
+Bed channel configuration      : L R C LFE Ls Rs Lb Rb Tfl Tfr Tbl Tbr
+Dialog Normalization           : -19 dB
+compr                          : -0.28 dB
+dmixmod                        : Lo/Ro
+ltrtcmixlev                    : -3.0 dB
+ltrtsurmixlev                  : -3.0 dB
+lorocmixlev                    : -3.0 dB
+lorosurmixlev                  : -3.0 dB
+dialnorm_Average               : -19 dB
+dialnorm_Minimum               : -19 dB
+dialnorm_Maximum               : -19 dB
+
+Text
+ID                             : 4
+Format                         : UTF-8
+Codec ID                       : S_TEXT/UTF8
+Codec ID/Info                  : UTF-8 Plain Text
+Duration                       : 3 min 10 s
+Bit rate                       : 63 b/s
+Frame rate                     : 0.241 FPS
+Count of elements              : 46
+Stream size                    : 1.47 KiB (0%)
+Title                          : English (Lyrics)
+Language                       : English
+Default                        : No
+Forced                         : No
+
+Image #1
+Type                           : Cover
+Title                          : cover.png
+Format                         : PNG
+Format/Info                    : Portable Network Graphic
+Compression                    : Deflate
+Format settings                : Linear
+Muxing mode                    : Attachment
+Width                          : 1 366 pixels
+Height                         : 768 pixels
+Display aspect ratio           : 16:9
+Color space                    : RGB
+Bit depth                      : 8 bits
+Compression mode               : Lossless
+Stream size                    : 1.10 MiB (0%)
+Color range                    : Full
+Color primaries                : BT.709
+Transfer characteristics       : BT.709
+Matrix coefficients            : Identity
+Gamma                          : 0.455
+
+Image #2
+Type                           : Cover
+Title                          : album_cover.jpg
+Format                         : JPEG
+Muxing mode                    : Attachment
+Width                          : 1 500 pixels
+Height                         : 1 500 pixels
+Color space                    : YUV
+Chroma subsampling             : 4:4:4
+Bit depth                      : 8 bits
+Compression mode               : Lossy
+Stream size                    : 653 KiB (0%)
+</pre>
+</div></div>
+</div><br />
+
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must reply before you can see the hidden data contained here.</blockquote>
+</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[c00lerthanu]]></author>
+                <pubDate>Sat, 12 Dec 2026 08:57:25 +0800</pubDate>
+                </item>
+<item>
+                <title><![CDATA[【Albums (lossless)】ALAC - Justin Timberlake: LoveSounds by Andrew Hypes (DJ Mix) [ALAC 24bits 44.1kHz]]]></title>
+                <link><![CDATA[https://sharemania.us/threads/justin-timberlake-lovesounds-by-andrew-hypes-dj-mix-alac-24bits-44-1khz.316230/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<div style="text-align: center"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/ba/46/ffba4634-a3c2-d89e-c6fc-7208dd4e853e/4ac53088-0ccf-4f22-bc97-c74bc5736210.png/1000x1000bb.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/ba/46/ffba4634-a3c2-d89e-c6fc-7208dd4e853e/4ac53088-0ccf-4f22-bc97-c74bc5736210.png/1000x1000bb.jpg" /> <br />
+<br />
+<b>Justin Timberlake: LoveSounds by Andrew Hypes (DJ Mix)</b><br />
+ALAC 24bits 44.1kHz<br />
+<span style="color: #808080">Source: Apple Music</span><br />
+
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must either reply or click 'Like' to see the hidden information contained here.</blockquote>
+</div></div><ul>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Holy Grail (feat. Justin Timberlake) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">That Girl / Yeah Glo! (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Pusher Love Girl (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Cry Me a River (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Doja / Ayo Technology (feat. Justin Timberlake) / Pony (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Take It from Here (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">What Goes Around.../...Comes Around (Interlude) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Losing My Way (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">You Got It On (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Let&#039;s Take a Ride (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Deliverance / (Oh No) What You Got (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Creep / Liar (feat. Fireboy DML) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Señorita (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Carry Out (feat. Justin Timberlake) / Grindin&#039; (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Summer Love (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Play / Fame (DJ Mighty Moves Edit) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Medley: Sexy Ladies / Let Me Talk to You (Prelude) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Last Night (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">The Other Side (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Rock Your Body (NICK BIKE Edit) / squabble up (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Suit &amp; Tie (feat. JAŸ-Z) / Never Too Much (KDaGreat &amp; Itsnyceman Remix) [DJ Got Now Edit] [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Give It to Me (feat. Justin Timberlake &amp; Nelly Furtado) / Poison / Futuresex / Lovesound (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">4 Minutes (feat. Justin Timberlake &amp; Timbaland) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Say Something (feat. Chris Stapleton) [Kay Stafford Remix] / Signs (feat. Charlie Wilson &amp; Justin Timberlake) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Like I Love You (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Signs (feat. Charlie Wilson &amp; Justin Timberlake) / Super Freak (NICK BIKE &amp; DJ Got Now Edit) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Brand New (with Justin Timberlake) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">No Angels / Sex with Me (Andrew Hypes Edit) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">What Lovers Do / BE YOUR GIRL (KAYTRANADA Remix) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Until The End Of Time (with Beyoncé) [Remix] [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">My Love (feat. T.I.) [esentrik Edit] [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">SexyBack (feat. Timbaland) / My Favorite Drug (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Don&#039;t Hold the Wall (Mixed) </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Let the Groove Get In / Conga (Trayze Edit) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Bounce (feat. Dr. Dre) [Mixed] </span></span></i></li>
+<li><i><span style="font-family: 'Trebuchet MS'"><span style="color: #404040">Mirrors (Mixed) </span></span></i></li>
+</ul>
+
+<div class="bbCodeBlock bbCodeCode">
+	<div class="type">Code:</div>
+	<pre>General
+Complete name                            : 1-04 Cry Me a River (Mixed).m4a
+Format                                   : MPEG-4
+Format profile                           : Apple audio with iTunes info
+Codec ID                                 : M4A  (M4A /mp42/isom/iso5)
+File size                                : 43.8 MiB
+Duration                                 : 2 min 57 s
+Overall bit rate mode                    : Variable
+Overall bit rate                         : 2 071 kb/s
+Title                                    : Cry Me a River (Mixed)
+Album                                    : Justin Timberlake: LoveSounds by Andrew Hypes (DJ Mix)
+Album/Performer                          : Andrew Hypes
+Part/Position                            : 1
+Part/Total                               : 1
+Track name/Position                      : 4
+Track name/Total                         : 36
+Compilation                              : Yes
+Performer                                : Justin Timberlake
+Genre                                    : Pop
+ContentType                              : Music
+Recorded date                            : 2026-12-11
+Encoded date                             : 2026-12-04 20:20:25 UTC
+Tagged date                              : 2026-12-04 20:20:25 UTC
+ISRC                                     : US23A8158661
+Cover                                    : Yes
+Cover type                               : Cover
+Lyrics                                   : You were my sun, you were my earth / But you didn't know all the ways I loved you, no / So you took a chance and made other plans / But I bet you didn't think that they would come crashing down, no / You don't have to say / What you did / I already know / I found out from him / Now there's just no chance / With you and me / There'll never be / And don't it make you sad about it? / You told me you loved me, why did you leave me all alone? / Now you tell me you need me when you call me on the phone / Girl, I refuse, you must have me confused with some other guy / The bridges were burned, now it's your turn to cry / Cry me a river / Cry me a river / Cry me a river / Cry me a river (Yeah, yeah) / You know that they say that some things are better left unsaid / And it wasn't like you only talked to him and you know it / Don't act like you don't know it / And all of these things people told me keep messin' with my head (Messin' with my head) / Should've picked honesty, then you may not have blown it, yeah / You don't have to say (Don't have to say) / What you did (What you did) / I already know (I already know) / I found out from him (Uh) / Now there's just no chance (No chance) / With you and me (You and me) / There'll never be / And don't it make you sad about it? / You told me you loved me, why did you leave me all alone? (All alone) / Now you tell me you need me when you call me on the phone (When you call me on the phone) / Girl, I refuse, you must have me confused with some other guy (Not like them, baby) / The bridges were burned, now it's your turn (It's your turn) to cry (So) / Cry me a river (Go on and just) / Cry me a river (Go on and just) / Cry me a river (Baby, go on and just) / Cry me a river (Yeah, yeah) / Oh (Oh, well) / The damage is done, so I guess I'll be leavin' (Oh, oh, oh) / Oh (Oh, well) / The damage is done, so I guess I'll be leavin' (Oh, oh, oh) / Oh (Oh, well) / The damage is done, so I guess I'll be leavin' (Oh, oh, oh) / Oh (Oh, well) / The damage is done, so I guess I'll be l-l-l-l-leavin' (Oh, oh, oh) / You don't have to say (Don't have to say) / What you did (What you did) / I already know (I already know) / I found out from him (Uh) / Now there's just no chance (No chance) / With you and me (You and me) / There'll never be / Don't it make you sad about it? / Cry me a river (Go on and just) / Cry me a river (Baby, go on and just) / Cry me a river (You can go on and just) / Cry me a river (Yeah, yeah) / Cry me a river (Baby, go on and just) / Cry me a river (Go on and just) / Cry me a river (Come on, baby, cry) / Cry me a river (Don't wanna cry no more, yeah, yeah) / Cry me a river / Cry me a river / Oh, cry me a river / Oh, cry me a river / Oh, cry me a river (Cry me, cry me) / Oh, cry me a river (Cry me, cry me) / Oh, cry me a river (Cry me, cry me) / Oh, cry me a river (Cry me, cry me) / Oh, cry me a river (Cry me, cry me) / Oh, cry me a river (Cry me, cry me) / Oh, cry me a river (Cry me, cry me)
+Rating                                   : Explicit
+UPC                                      : 5059449403472
+PlayListID                               : 6843121978
+AlbumTitleID                             : 398128
+
+Audio
+ID                                       : 1
+Format                                   : ALAC
+Codec ID                                 : alac
+Codec ID/Info                            : Apple Lossless Audio Codec
+Duration                                 : 2 min 57 s
+Duration_LastFrame                       : -81 ms
+Bit rate mode                            : Variable
+Bit rate                                 : 1 693 kb/s
+Nominal bit rate                         : 2 117 kb/s
+Channel(s)                               : 2 channels
+Sampling rate                            : 44.1 kHz
+Bit depth                                : 24 bits
+Stream size                              : 35.8 MiB (82%)
+Title                                    : Core Media Audio
+Encoded date                             : 2026-12-04 20:20:25 UTC
+Tagged date                              : 2026-12-04 20:20:25 UTC
+
+Image
+Type                                     : Cover
+Format                                   : JPEG
+Muxing mode                              : moov-meta-covr
+Width                                    : 3 000 pixels
+Height                                   : 3 000 pixels
+Color space                              : YUV
+Chroma subsampling                       : 4:4:4
+Bit depth                                : 8 bits
+Compression mode                         : Lossy
+Stream size                              : 8.00 MiB (18%)</pre>
+</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[nikhoetine]]></author>
+                <pubDate>Sat, 12 Dec 2026 08:57:25 +0800</pubDate>
+                </item>
+<item>
+                <title><![CDATA[【Requests】[REQ AUD] - FLAC - Lali - Bailarás | AMZN 24bit / 44.1kHz]]></title>
+                <link><![CDATA[https://sharemania.us/threads/flac-lali-bailar%C3%A1s-amzn-24bit-44-1khz.316231/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<a href="https://sharemania.us/threads/lali-bailar%C3%A1s-canci%C3%B3n-de-la-serie-el-fin-del-amor-amzn-24bit-44-1khz.207812/" class="internalLink">Canción de la serie &quot;El Fin del Amor&quot;</a><br />
+<br />
+<a href="https://sharemania.us/threads/req-aud-lali-bailar%C3%A1s-amazon-music.207810/" class="internalLink">Filled - [REQ AUD] Lali - Bailarás (Amazon Music) | ShareMania.US</a>  Aca esta borrado/caido el link
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[...hUgOp...]]></author>
+                <pubDate>Sat, 12 Dec 2026 08:57:25 +0800</pubDate>
+                </item>
+<item>
                 <title><![CDATA[【Live Audios (lossless)】FLAC - RAYE - THIS SYMPHONY MAY CONTAIN HOPE. (Live at the Royal Albert Hall) [FLAC Hi-Res 24bits 48.0kHz]]]></title>
                 <link><![CDATA[https://sharemania.us/threads/raye-this-symphony-may-contain-hope-live-at-the-royal-albert-hall-flac-hi-res-24bits-48-0khz.316228/]]></link>
                 <description><![CDATA[<article>
@@ -5434,74 +5775,5 @@ The Signature Collecion</span></b><br />
 			</article>]]></description>
                 <author><![CDATA[flynn]]></author>
                 <pubDate>Fri, 11 Dec 2026 23:49:25 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【Requests】[REQ AUD] - KMFDM Symbols album FLAC Req.]]></title>
-                <link><![CDATA[https://sharemania.us/threads/kmfdm-symbols-album-flac-req.316182/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					Hi, guys,<br />
-<br />
-I am lookin for KMFDM Symbols flac album, maybe someone could share it ?<br />
-<br />
-Regards,<br />
-Azkis
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[Azkis]]></author>
-                <pubDate>Fri, 11 Dec 2026 23:41:45 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【HD Live Performances】WEB-DL - H1-KEY - Full Set (G-CON Gyeongnam Contents Fair 2026) 4K FanCam VP9 Opus]]></title>
-                <link><![CDATA[https://sharemania.us/threads/h1-key-full-set-g-con-gyeongnam-contents-fair-2026-4k-fancam-vp9-opus.316180/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					<a href="https://ibb.co/xKRzdKfP" target="_blank" class="externalLink" rel="nofollow"><img src="https://i.ibb.co/fVPrLVnB/h1-key-fancam-2026-1.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.ibb.co/fVPrLVnB/h1-key-fancam-2026-1.jpg" /></a><br />
-<a href="https://ibb.co/gMMyBrsn" target="_blank" class="externalLink" rel="nofollow"><img src="https://i.ibb.co/999nCpRM/h1-key-fancam-2026-2.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.ibb.co/999nCpRM/h1-key-fancam-2026-2.jpg" /></a><br />
-<a href="https://ibb.co/CSQvhZ6" target="_blank" class="externalLink" rel="nofollow"><img src="https://i.ibb.co/0zrZhSK/h1-key-fancam-2026-3.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.ibb.co/0zrZhSK/h1-key-fancam-2026-3.jpg" /></a><br />
-<a href="https://ibb.co/Xf3hVJJ4" target="_blank" class="externalLink" rel="nofollow"><img src="https://i.ibb.co/zW7yNff5/h1-key-fancam-2026-4.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.ibb.co/zW7yNff5/h1-key-fancam-2026-4.jpg" /></a><br />
-<a href="https://ibb.co/pjQVxZhw" target="_blank" class="externalLink" rel="nofollow"><img src="https://i.ibb.co/tpzj4cLK/h1-key-fancam-2026-5.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.ibb.co/tpzj4cLK/h1-key-fancam-2026-5.jpg" /></a><br />
-<br />
-[4K30p / 2.66GB / 22:07min / VP9 / Opus / WebM]<br />
-<br />
-Transfer.it<br />
-
-
-
-
-<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
-	<div class="attribution type">Hidden Content:</div>
-	<blockquote>You must either reply or click 'Like' to see the hidden information contained here.</blockquote>
-</div>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[withcap]]></author>
-                <pubDate>Fri, 11 Dec 2026 21:49:24 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【Music Videos】Madonna -  Frozen (Calderone Radio Edit) (B Roll)]]></title>
-                <link><![CDATA[https://sharemania.us/threads/madonna-frozen-calderone-radio-edit-b-roll.316181/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					<div style="text-align: center">Fan Made<br />
-<img src="https://i.postimg.cc/TPhjSVGP/Madonna-Frozen-(Calderone-Radio-Edit)-(B-Roll)-mp4-thumbs.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.postimg.cc/TPhjSVGP/Madonna-Frozen-(Calderone-Radio-Edit)-(B-Roll)-mp4-thumbs.jpg" /> <br />
-
-
-
-
-<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
-	<div class="attribution type">Hidden Content:</div>
-	<blockquote>You must either reply or click 'Like' to see the hidden information contained here.</blockquote>
-</div></div>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[Fan Made]]></author>
-                <pubDate>Fri, 11 Dec 2026 21:49:24 +0800</pubDate>
                 </item>
                 </channel></rss>
