@@ -7,6 +7,115 @@
  <atom:link href="http://www.gettyimg.com/" rel="self" type="application/rss+xml" />
 
  <item>
+                <title><![CDATA[【Albums (lossless)】FLAC - Dance Gavin Dance UNMASTERED - [16B/44.kHz] (DR13)]]></title>
+                <link><![CDATA[https://sharemania.us/threads/dance-gavin-dance-unmastered-16b-44-khz-dr13.316471/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					Before it got all clipped and limited...<br />
+<img src="https://i.imgur.com/kkQ86lj.png" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.imgur.com/kkQ86lj.png" /><br />
+<img src="https://i.imgur.com/ufdnYAj.png" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.imgur.com/ufdnYAj.png" /><br />
+<br />
+<br />
+
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Dynamic Range</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">foobar2000 v2.26.1 / DR Meter v1.0.7<br />
+log date: 2026-12-14 21:33:59<br />
+<br />
+--------------------------------------------------------------------------------<br />
+Analyzed: Dance Gavin Dance / Dance Gavin Dance<br />
+--------------------------------------------------------------------------------<br />
+<br />
+DR         Peak           RMS       Duration Track<br />
+--------------------------------------------------------------------------------<br />
+DR12      -3.10 dBFS   -17.43 dBFS      4:26 01-Alex English<br />
+DR12      -2.66 dBFS   -17.26 dBFS      2:40 02-Buffalo!<br />
+DR13      -2.17 dBFS   -17.09 dBFS      3:06 03-Me and Zoloft Get Along Just Fine<br />
+DR13      -2.24 dBFS   -17.28 dBFS      3:46 04-The Robot With Human Hair Pt. 3<br />
+DR11      -2.40 dBFS   -16.96 dBFS      4:25 05-Hot Water on Wool<br />
+DR12      -2.63 dBFS   -17.17 dBFS      1:56 06-Hot Water on Wool (reprise)<br />
+DR12      -2.44 dBFS   -16.88 dBFS      3:38 07-Uneasy Hearts Weigh the Most<br />
+DR14      -1.30 dBFS   -17.67 dBFS      4:16 08-Caviar<br />
+DR13      -0.18 dBFS   -17.09 dBFS      5:06 09-Rock Solid<br />
+DR13      -1.80 dBFS   -17.36 dBFS      3:31 10-Burning Down the Nicotine Armoire Pt. 2<br />
+DR12      -2.35 dBFS   -17.17 dBFS      3:09 11-Reprogramming Mental Preprogramming<br />
+DR14      -0.90 dBFS   -17.32 dBFS      2:54 12-Skyhook<br />
+DR13      -2.16 dBFS   -17.04 dBFS      4:24 13-People You Know<br />
+--------------------------------------------------------------------------------<br />
+<br />
+Number of tracks:  13<br />
+Official DR value: DR13<br />
+<br />
+Samplerate:        44100 Hz<br />
+Channels:          2<br />
+Bits per sample:   16<br />
+Bitrate:           896 kbps<br />
+Codec:             FLAC<br />
+================================================================================</div>
+</div><br />
+<br />
+
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Dynamic Range of the regular version</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">foobar2000 v2.25.8 / DR Meter v1.0.7<br />
+log date: 2026-09-16 16:38:17<br />
+<br />
+--------------------------------------------------------------------------------<br />
+Analyzed: Dance Gavin Dance / Dance Gavin Dance<br />
+--------------------------------------------------------------------------------<br />
+<br />
+DR         Peak           RMS       Duration Track<br />
+--------------------------------------------------------------------------------<br />
+DR4        0.00 dBFS    -6.24 dBFS      4:26 01-Alex English<br />
+DR5        0.00 dBFS    -6.03 dBFS      2:40 02-Buffalo!<br />
+DR5        0.00 dBFS    -6.29 dBFS      3:06 03-Me and Zoloft Get Along Just Fine<br />
+DR5        0.00 dBFS    -5.93 dBFS      3:46 04-The Robot With Human Hair Pt. 3<br />
+DR4        0.00 dBFS    -6.08 dBFS      4:27 05-Hot Water on Wool<br />
+DR4        0.00 dBFS    -5.56 dBFS      1:56 06-Hot Water on Wool (Reprise)<br />
+DR5        0.00 dBFS    -6.71 dBFS      3:38 07-Uneasy Hearts Weigh the Most<br />
+DR4        0.00 dBFS    -6.20 dBFS      4:16 08-Caviar<br />
+DR5        0.00 dBFS    -6.84 dBFS      5:06 09-Rock Solid<br />
+DR4        0.00 dBFS    -6.13 dBFS      3:32 10-Burning Down the Nicotine Armoire Pt. 2<br />
+DR5        0.00 dBFS    -5.96 dBFS      3:10 11-Reprogramming Mental Preprogramming<br />
+DR5        0.00 dBFS    -6.59 dBFS      2:54 12-Skyhook<br />
+DR5        0.00 dBFS    -9.73 dBFS      9:22 13-People You Know<br />
+--------------------------------------------------------------------------------<br />
+<br />
+Number of tracks:  13<br />
+Official DR value: DR5<br />
+<br />
+Samplerate:        44100 Hz<br />
+Channels:          2<br />
+Bits per sample:   16<br />
+Bitrate:           983 kbps<br />
+Codec:             FLAC<br />
+================================================================================</div>
+</div><br />
+<br />
+
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must either reply or click 'Like' to see the hidden information contained here.</blockquote>
+</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[someone5112]]></author>
+                <pubDate>Tue, 15 Dec 2026 04:57:22 +0800</pubDate>
+                </item>
+<item>
                 <title><![CDATA[【Requests】[REQ VID] - REUP- Mariah&#039;s Christmas: The Magic Continues (2021)]]></title>
                 <link><![CDATA[https://sharemania.us/threads/reup-mariahs-christmas-the-magic-continues-2021.316470/]]></link>
                 <description><![CDATA[<article>
@@ -2528,29 +2637,6 @@ House Of Love (12&quot; Version) – 6:06<br />
 House Of Love (Dub) – 5:25 <br />
 <br />
 <a href="https://mega.nz/file/OtFWHSrK#K8BhddulYN_ikO839j0zfZ_AF2D5lS265PJ68x7EjQA" target="_blank" class="externalLink" rel="nofollow">Download</a>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[repeathistory]]></author>
-                <pubDate>Mon, 14 Dec 2026 06:57:29 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【Singles (lossless)】ALAC - RuPaul - Back To My Roots (US CD Maxi Single)]]></title>
-                <link><![CDATA[https://sharemania.us/threads/rupaul-back-to-my-roots-us-cd-maxi-single.316421/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					<a href="https://imgbb.com/" target="_blank" class="externalLink" rel="nofollow"><img src="https://i.ibb.co/cSYZxNyR/Back-To-My-Roots-US-CD-Maxi-Single.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.ibb.co/cSYZxNyR/Back-To-My-Roots-US-CD-Maxi-Single.jpg" /></a><br />
-<br />
-Back To My Roots (7&quot; Version) – 3:32<br />
-Back To My Roots (Jheri Curl Juice Mix) – 7:15<br />
-Back To My Roots (Murk&#039;s Curl Activator Mix) – 7:23<br />
-Supermodel (&quot;Work It Mr. DJ&quot; - Tribal Mix) – 4:39<br />
-Back To My Roots (Oscar G&#039;s Dope Dub) – 6:32<br />
-Back To My Roots (Jheri Curl Juice Dub) – 5:24<br />
-Strüdelmodel – 2:00<br />
-<br />
-<a href="https://mega.nz/file/G4U3nBIT#ET9U8pz056ZSPNxzKAi98VtWrmA658mB38sl2LIh4ZM" target="_blank" class="externalLink" rel="nofollow">Download</a>
 					<div class="messageTextEndMarker">&nbsp;</div>
 				</blockquote>
 			</article>]]></description>
