@@ -53,6 +53,7 @@ jobs:
           #抓javgg
           #python uc.py https://sharemania.us/ | tee sharemania.html
           python sb.py https://www.do-mi.cc/?s=. | tee do-mi.html
+          python sb.py https://www.do-mi.club/?s=. | tee  -a do-mi.html
           #python sb.py "https://www.facebook.com/aki.thrash.1" | tee  aki.thrash.1.html
           python sb.py "https://video.unext.jp/live/browse/group/LGP0000000001" | tee  unext.html
 
