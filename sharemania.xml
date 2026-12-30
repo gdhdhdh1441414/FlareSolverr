@@ -7,6 +7,127 @@
  <atom:link href="http://www.gettyimg.com/" rel="self" type="application/rss+xml" />
 
  <item>
+                <title><![CDATA[【UPSCALED】Marina &amp; The Diamonds - Hollywood  [Color Correction: 1080p AI Upscale AVC-10bit] (by D4RYL)]]></title>
+                <link><![CDATA[https://sharemania.us/threads/marina-the-diamonds-hollywood-color-correction-1080p-ai-upscale-avc-10bit-by-d4ryl.317519/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<img src="https://images4.imgbox.com/5f/25/xXKQHmDC_o.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://images4.imgbox.com/5f/25/xXKQHmDC_o.jpg" /><br />
+<img src="https://images4.imgbox.com/e7/e2/VRl1oPFs_o.png" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://images4.imgbox.com/e7/e2/VRl1oPFs_o.png" /><br />
+<b>Source</b>: Original upscale @<a href="https://sharemania.us/members/d4ryl.579/" class="internalLink">D4RYL</a> here: <a href="https://sharemania.us/threads/marina-the-diamonds-hollywood-starlight-precise-1080p-upscale.317498/" class="internalLink">https://sharemania.us/threads/marina-the-diamonds-hollywood-starlight-precise-1080p-upscale.317498/</a><br />
+I just did the color transfer from sd to hd and added some grain with geq filter for more skin detail (for the plastic looking effect upscales create)<br />
+
+
+<div class="bbCodeBlock bbCodeCode">
+	<div class="type">Code:</div>
+	<pre>full ffmpeg command :
+start /low /b /wait ffmpeg -y -i &quot;G:\Marina &amp; The Diamonds - Hollywood (Director's Cut)_1080p_slp.mkv&quot; -vf &quot;zscale=matrixin=bt470bg:transferin=bt709:primariesin=bt470bg:rangein=limited:matrix=bt709:transfer=bt709:primaries=bt709:range=limited:filter=spline36:dither=ordered,format=yuv420p,geq=lum='p(X,Y)+((random(1)+random(1)+random(1)+random(1)-2)*4)*(gt(p(X,Y),44))':cb='p(X,Y)':cr='p(X,Y)',scdet=threshold=15&quot; -c:v libx264 -crf 20 -preset slow -pix_fmt yuv420p10le -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -force_key_frames scd_metadata -x264-params &quot;ref=3:direct=auto:b-adapt=2:bframes=4:rc-lookahead=50:keyint=250:min-keyint=25:scenecut=0:subme=7:trellis=2:me=hex:me_range=16:weightp=2:weightb=1:qcomp=0.65:no-mbtree=1:aq-mode=1:aq-strength=1.00:deblock=-1,-1:psy-rd=1.00,0.00:no-fast-pskip=0:chroma_qp_offset=0:dct-decimate=0&quot; -c:a copy &quot;G:\Marina &amp; The Diamonds - Hollywood (Director's Cut)_1080p_slp-[scenecut-12.29.26]-geq3.mkv&quot;
+</pre>
+</div>
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">AI summary about geq filter</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">geq=lum=&#039;p(X,Y)+((random(1)+random(1)+random(1)+random(1)-2)*2)*(gt(p(X,Y),44))&#039;:cb=&#039;p(X,Y)&#039;:cr=&#039;p(X,Y)&#039;<br />
+<br />
+This FFmpeg filter adds simulated film grain or monochrome noise exclusively to the brighter areas of the video while leaving the dark areas and colors untouched.<br />
+Here is the exact breakdown of how this geq (generic expression) filter works piece by piece:<br />
+1. Color Channel Routing<br />
+<ul>
+<li>cb=&#039;p(X,Y)&#039; and cr=&#039;p(X,Y)&#039;: These control the chroma (color) channels. By setting them to their current pixel values p(X,Y), the filter leaves the video colors completely unchanged.</li>
+<li>lum=...: This applies the expression only to the luma (brightness/greyscale) channel.</li>
+</ul>2. The Noise Generation math<br />
+Inside the lum expression, the core noise engine is this mathematical cluster:<br />
+((random(1)+random(1)+random(1)+random(1)-2)*2)<br />
+<ul>
+<li>The Central Limit Theorem at work: A single random(1) creates harsh, completely uniform white noise. By adding four random numbers together and subtracting 2, the filter generates a Gaussian (bell-curve) distribution. This creates a much softer, more natural-looking noise that closely mimics organic film grain rather than digital static.</li>
+<li>The Multiplier (*2): This scales the intensity of the noise, making the grain visible enough to notice.</li>
+</ul>3. The Brightness Threshold (The gt function)<br />
+The final part of the expression restricts where the noise is allowed to appear:<br />
+*(gt(p(X,Y),44))<br />
+<ul>
+<li>gt(p(X,Y), 44): This checks if the current pixel&#039;s brightness is greater than 44 (on a standard 0–255 scale).</li>
+<li>The Logic: If the pixel is dark (brightness \(\le \) 44), the expression evaluates to 0. Multiplying the noise by 0 completely cancels it out. If the pixel is bright (brightness \(&gt;\) 44), it evaluates to 1, allowing the noise to be added to the original pixel value p(X,Y).</li>
+</ul>Summary of Effect<br />
+When you run this filter, your shadows and dark backgrounds will remain perfectly clean, while your midtones and highlights will take on a textured, cinematic grain.</div>
+</div>
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">MediaInfo</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">Format                      : Matroska<br />
+Format version              : Version 4<br />
+File size                   : 393 MiB<br />
+Duration                    : 3 min 25 s<br />
+Overall bit rate            : 16.0 Mb/s<br />
+Frame rate                  : 25.000 FPS<br />
+Writing application         : Lavf63.7.100<br />
+Writing library             : Lavf63.7.100<br />
+ErrorDetectionType          : Per level 1<br />
+VIDEOAI                     : Enhanced using slp-2.6; and NaN. Changed resolution to 1920x1056<br />
+VIDEOAI_APPLICATION         : Topaz Video 1.7.2<br />
+VIDEOAI_PROVIDER            : Topaz Labs<br />
+VIDEOAI_TIMESTAMP           : 2026-12-05T13:26:19.699Z<br />
+Video<br />
+ID                          : 1<br />
+Format                      : AVC<br />
+Format/Info                 : Advanced Video Codec<br />
+Format profile              : High 10@L4<br />
+Format settings             : CABAC / 4 Ref Frames<br />
+Format settings, CABAC      : Yes<br />
+Format settings, Reference  : 4 frames<br />
+Codec ID                    : V_MPEG4/ISO/AVC<br />
+Duration                    : 3 min 25 s<br />
+Width                       : 1 920 pixels<br />
+Height                      : 1 056 pixels<br />
+Display aspect ratio        : 16:9<br />
+Frame rate mode             : Constant<br />
+Frame rate                  : 25.000 FPS<br />
+Color space                 : YUV<br />
+Chroma subsampling          : 4:2:0<br />
+Bit depth                   : 10 bits<br />
+Scan type                   : Progressive<br />
+Writing library             : x264 core 165 r3223 0480cb0<br />
+Encoding settings           : cabac=1 / ref=3 / deblock=1:-1:-1 / analyse=0x3:0x113 / me=hex / subme=7 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=1 / me_range=16 / chroma_me=1 / trellis=2 / 8x8dct=1 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=-2 / threads=6 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=4 / b_pyramid=2 / b_adapt=2 / b_bias=0 / direct=3 / weightb=1 / open_gop=0 / weightp=2 / keyint=250 / keyint_min=25 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=20.0 / qcomp=0.65 / qpmin=0 / qpmax=81 / qpstep=4 / ip_ratio=1.40 / pb_ratio=1.30 / aq=1:1.00<br />
+Default                     : No<br />
+Forced                      : No<br />
+Color range                 : Limited<br />
+Color primaries             : BT.709<br />
+Transfer characteristics    : BT.709<br />
+Matrix coefficients         : BT.709<br />
+Audio<br />
+ID                          : 2<br />
+Format                      : AAC LC<br />
+Format/Info                 : Advanced Audio Codec Low Complexity<br />
+Codec ID                    : A_AAC-2<br />
+Duration                    : 3 min 23 s<br />
+Channel(s)                  : 2 channels<br />
+Channel layout              : L R<br />
+Sampling rate               : 44.1 kHz<br />
+Frame rate                  : 43.066 FPS (1024 SPF)<br />
+Compression mode            : Lossy<br />
+Default                     : Yes<br />
+Forced                      : No</div>
+</div><b>New link added 30-12-26</b><br />
+
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must either reply or click 'Like' to see the hidden information contained here.</blockquote>
+</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[ianarturis]]></author>
+                <pubDate>Thu, 31 Dec 2026 04:33:23 +0800</pubDate>
+                </item>
+<item>
                 <title><![CDATA[【Albums (lossless)】FLAC - Tame Impala - 2025 - Deadbeat (LP) [24bit-192kHz] [FLAC]]]></title>
                 <link><![CDATA[https://sharemania.us/threads/tame-impala-2025-deadbeat-lp-24bit-192khz-flac.317518/]]></link>
                 <description><![CDATA[<article>
@@ -1742,41 +1863,5 @@ Dropbox<br />
 			</article>]]></description>
                 <author><![CDATA[djrickjk]]></author>
                 <pubDate>Wed, 30 Dec 2026 09:49:43 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【Albums (lossless)】FLAC - Isocracy - Bedtime For Isocracy]]></title>
-                <link><![CDATA[https://sharemania.us/threads/isocracy-bedtime-for-isocracy.317470/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					So, I&#039;ve been looking for this around for a while now but thankfully I managed to find it and I decided to share it here.<br />
-<br />
-<img src="https://i.discogs.com/pmJTyq0FCvIQQPyNrW0kdfA1nLuElpWaIr5wuqDZhag/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMDc5/MzMtMTQ3MzEyOTg4/MC00MjI0LmpwZWc.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.discogs.com/pmJTyq0FCvIQQPyNrW0kdfA1nLuElpWaIr5wuqDZhag/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMDc5/MzMtMTQ3MzEyOTg4/MC00MjI0LmpwZWc.jpeg" /> <br />
-<br />
-Tracklist:<br />
-01.  Zimbabwean Hell Rock (Slight Return)<br />
-02.  Rodeo<br />
-03.  Hippie Man <br />
-04.  Two Blocks Away <br />
-05. Eight<br />
-06.  Amilyplympt Three<br />
-07.  Funky Brakewire<br />
-08.  Ten Seconds Of Anarchy<br />
-09.  Swisher Sweets<br />
-10.  Sgalf Etaredefnoc<br />
-<br />
-
-
-
-
-<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
-	<div class="attribution type">Hidden Content:</div>
-	<blockquote>You must either reply or click 'Like' to see the hidden information contained here.</blockquote>
-</div>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[clarencesp2004]]></author>
-                <pubDate>Wed, 30 Dec 2026 08:49:21 +0800</pubDate>
                 </item>
                 </channel></rss>
