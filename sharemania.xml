@@ -7,6 +7,216 @@
  <atom:link href="http://www.gettyimg.com/" rel="self" type="application/rss+xml" />
 
  <item>
+                <title><![CDATA[【UPSCALED】Timbaland - If We Ever Meet Again (feat. Katy Perry) [Non-AI 1080p]]]></title>
+                <link><![CDATA[https://sharemania.us/threads/timbaland-if-we-ever-meet-again-feat-katy-perry-non-ai-1080p.317563/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<img src="https://i.ibb.co/TBRJc38q/If-We-Ever-Meet-Again-716.png" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.ibb.co/TBRJc38q/If-We-Ever-Meet-Again-716.png" /><br />
+<div style="text-align: center"><b>Source</b>: Master ProRes&#8203;</div>
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">MediaInfo</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">
+
+<div class="bbCodeBlock bbCodeCode">
+	<div class="type">Code:</div>
+	<pre>
+General
+Format                                   : Matroska
+Format version                           : Version 4
+File size                                : 1.06 GiB
+Duration                                 : 5 min 11 s
+Overall bit rate                         : 29.3 Mb/s
+Frame rate                               : 23.976 FPS
+Encoded date                             : 2026-12-31 15:53:32 UTC
+Writing application                      : mkvmerge 103.0 ('The Darkness') 64-bit
+Writing library                          : libebml v1.4.7 + libmatroska v1.7.2
+
+Video
+ID                                       : 1
+Format                                   : HEVC
+Format/Info                              : High Efficiency Video Coding
+Format profile                           : Main 10@L4@Main
+Codec ID                                 : V_MPEGH/ISO/HEVC
+Duration                                 : 5 min 11 s
+Bit rate                                 : 27.0 Mb/s
+Width                                    : 1 920 pixels
+Height                                   : 1 080 pixels
+Display aspect ratio                     : 16:9
+Frame rate mode                          : Constant
+Frame rate                               : 23.976 (24000/1001) FPS
+Color space                              : YUV
+Chroma subsampling                       : 4:2:0
+Bit depth                                : 10 bits
+Scan type                                : Progressive
+Bits/(Pixel*Frame)                       : 0.544
+Stream size                              : 1 005 MiB (92%)
+Language                                 : English
+Default                                  : Yes
+Forced                                   : Yes
+Color range                              : Limited
+Color primaries                          : BT.601 NTSC
+Transfer characteristics                 : BT.601
+Matrix coefficients                      : BT.601
+
+Audio
+ID                                       : 2
+Format                                   : PCM
+Format settings                          : Little / Signed
+Codec ID                                 : A_PCM/INT/LIT
+Duration                                 : 5 min 11 s
+Bit rate mode                            : Constant
+Bit rate                                 : 2 304 kb/s
+Channel(s)                               : 2 channels
+Sampling rate                            : 48.0 kHz
+Frame rate                               : 25.002 FPS (1920 SPF)
+Bit depth                                : 24 bits
+Stream size                              : 85.6 MiB (8%)
+Language                                 : English
+Default                                  : Yes
+Forced                                   : No
+
+</pre>
+</div></div>
+</div>
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Download</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText"><a href="https://send.now/p21edfuuizf9" target="_blank" class="externalLink" rel="nofollow">Mirror1 </a>| Mirror2</div>
+</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[JL92]]></author>
+                <pubDate>Thu, 31 Dec 2026 23:57:37 +0800</pubDate>
+                </item>
+<item>
+                <title><![CDATA[【UPSCALED】Marina &amp; The Diamonds - Oh No! [Color Correction: 1080p AI Upscale AVC-10bit] (by D4RYL)]]></title>
+                <link><![CDATA[https://sharemania.us/threads/marina-the-diamonds-oh-no-color-correction-1080p-ai-upscale-avc-10bit-by-d4ryl.317562/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<img src="https://images4.imgbox.com/f1/b0/1Du12uiA_o.png" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://images4.imgbox.com/f1/b0/1Du12uiA_o.png" /><img src="https://images4.imgbox.com/4d/ff/XuzQ7HGD_o.png" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://images4.imgbox.com/4d/ff/XuzQ7HGD_o.png" /><br />
+<b>Source</b>: Original upscale @<a href="https://sharemania.us/members/d4ryl.579/" class="internalLink">D4RYL</a> here: <a href="https://sharemania.us/threads/marina-the-diamonds-oh-no-starlight-precise-1080p-upscale.317497/" class="internalLink">https://sharemania.us/threads/marina-the-diamonds-oh-no-starlight-precise-1080p-upscale.317497/</a><br />
+I just did the color transfer from sd to hd and added some grain with geq filter for more skin detail (for the plastic looking effect upscales create)<br />
+
+
+<div class="bbCodeBlock bbCodeCode">
+	<div class="type">Code:</div>
+	<pre>full ffmpeg command :
+start /low /b /wait ffmpeg -y -i &quot;G:\MARINA - Oh No!_1080p_slp.mkv&quot; -vf &quot;zscale=matrixin=smpte170m:transferin=bt709:primariesin=bt709:rangein=limited:matrix=bt709:transfer=bt709:primaries=bt709:range=limited:filter=spline36,format=yuv420p10le,geq=lum='p(X,Y)+((random(1)+random(1)+random(1)+random(1)-2)*18)*clip((p(X,Y)-170)/40,0,1)':cb='p(X,Y)':cr='p(X,Y)',scdet=threshold=13&quot; -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p10le -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -force_key_frames scd_metadata -x264-params &quot;ref=3:direct=auto:b-adapt=2:bframes=4:rc-lookahead=50:keyint=250:min-keyint=25:scenecut=0:subme=7:trellis=2:me=hex:me_range=16:weightp=2:weightb=1:qcomp=0.65:no-mbtree=1:aq-mode=1:aq-strength=1.00:deblock=-1,-1:psy-rd=1.00,0.15:no-fast-pskip=1:chroma_qp_offset=0:dct-decimate=0&quot; -c:a copy &quot;G:\MARINA - Oh No!_1080p_slp-scdet13.mkv&quot;
+</pre>
+</div>
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">AI summary about geq filter</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">geq=lum=&#039;p(X,Y)+((random(1)+random(1)+random(1)+random(1)-2)*2)*(gt(p(X,Y),44))&#039;:cb=&#039;p(X,Y)&#039;:cr=&#039;p(X,Y)&#039;<br />
+This FFmpeg filter adds simulated film grain or monochrome noise exclusively to the brighter areas of the video while leaving the dark areas and colors untouched.<br />
+Here is the exact breakdown of how this geq (generic expression) filter works piece by piece:<br />
+1. Color Channel Routing<br />
+<ul>
+<li>cb=&#039;p(X,Y)&#039; and cr=&#039;p(X,Y)&#039;: These control the chroma (color) channels. By setting them to their current pixel values p(X,Y), the filter leaves the video colors completely unchanged.</li>
+<li>lum=...: This applies the expression only to the luma (brightness/greyscale) channel.</li>
+</ul>2. The Noise Generation math<br />
+Inside the lum expression, the core noise engine is this mathematical cluster:<br />
+((random(1)+random(1)+random(1)+random(1)-2)*2)<br />
+<ul>
+<li>The Central Limit Theorem at work: A single random(1) creates harsh, completely uniform white noise. By adding four random numbers together and subtracting 2, the filter generates a Gaussian (bell-curve) distribution. This creates a much softer, more natural-looking noise that closely mimics organic film grain rather than digital static.</li>
+<li>The Multiplier (*2): This scales the intensity of the noise, making the grain visible enough to notice.</li>
+</ul>3. The Brightness Threshold (The gt function)<br />
+The final part of the expression restricts where the noise is allowed to appear:<br />
+*(gt(p(X,Y),44))<br />
+<ul>
+<li>gt(p(X,Y), 44): This checks if the current pixel&#039;s brightness is greater than 44 (on a standard 0–255 scale).</li>
+<li>The Logic: If the pixel is dark (brightness \(\le \) 44), the expression evaluates to 0. Multiplying the noise by 0 completely cancels it out. If the pixel is bright (brightness \(&gt;\) 44), it evaluates to 1, allowing the noise to be added to the original pixel value p(X,Y).</li>
+</ul>Summary of Effect<br />
+When you run this filter, your shadows and dark backgrounds will remain perfectly clean, while your midtones and highlights will take on a textured, cinematic grain.</div>
+</div>
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">MediaInfo</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">Format                      : Matroska<br />
+Format version              : Version 4<br />
+File size                   : 956 MiB<br />
+Duration                    : 3 min 4 s<br />
+Overall bit rate            : 43.5 Mb/s<br />
+Frame rate                  : 30.000 FPS<br />
+Writing application         : Lavf63.7.100<br />
+Writing library             : Lavf63.7.100<br />
+ErrorDetectionType          : Per level 1<br />
+VIDEOAI                     : Enhanced using slp-2.6; and NaN. Changed resolution to 1920x1080<br />
+VIDEOAI_APPLICATION         : Topaz Video 1.7.2<br />
+VIDEOAI_PROVIDER            : Topaz Labs<br />
+VIDEOAI_TIMESTAMP           : 2026-12-05T13:30:38.621Z<br />
+Video<br />
+ID                          : 1<br />
+Format                      : AVC<br />
+Format/Info                 : Advanced Video Codec<br />
+Format profile              : High 10@L4<br />
+Format settings             : CABAC / 4 Ref Frames<br />
+Format settings, CABAC      : Yes<br />
+Format settings, Reference  : 4 frames<br />
+Codec ID                    : V_MPEG4/ISO/AVC<br />
+Duration                    : 3 min 4 s<br />
+Width                       : 1 920 pixels<br />
+Height                      : 1 080 pixels<br />
+Display aspect ratio        : 16:9<br />
+Frame rate mode             : Constant<br />
+Frame rate                  : 30.000 FPS<br />
+Color space                 : YUV<br />
+Chroma subsampling          : 4:2:0<br />
+Bit depth                   : 10 bits<br />
+Scan type                   : Progressive<br />
+Writing library             : x264 core 165 r3223 0480cb0<br />
+Encoding settings           : cabac=1 / ref=3 / deblock=1:-1:-1 / analyse=0x3:0x113 / me=hex / subme=7 / psy=1 / psy_rd=1.00:0.15 / mixed_ref=1 / me_range=16 / chroma_me=1 / trellis=2 / 8x8dct=1 / cqm=0 / deadzone=21,11 / fast_pskip=0 / chroma_qp_offset=-3 / threads=6 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=0 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=4 / b_pyramid=2 / b_adapt=2 / b_bias=0 / direct=3 / weightb=1 / open_gop=0 / weightp=2 / keyint=250 / keyint_min=25 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=18.0 / qcomp=0.65 / qpmin=0 / qpmax=81 / qpstep=4 / ip_ratio=1.40 / pb_ratio=1.30 / aq=1:1.00<br />
+Default                     : No<br />
+Forced                      : No<br />
+Color range                 : Limited<br />
+Color primaries             : BT.709<br />
+Transfer characteristics    : BT.709<br />
+Matrix coefficients         : BT.709<br />
+Audio<br />
+ID                          : 2<br />
+Format                      : AAC LC<br />
+Format/Info                 : Advanced Audio Codec Low Complexity<br />
+Codec ID                    : A_AAC-2<br />
+Duration                    : 3 min 4 s<br />
+Channel(s)                  : 2 channels<br />
+Channel layout              : L R<br />
+Sampling rate               : 44.1 kHz<br />
+Frame rate                  : 43.066 FPS (1024 SPF)<br />
+Compression mode            : Lossy<br />
+Default                     : Yes<br />
+Forced                      : No</div>
+</div><b>New link added 31-12-26</b><br />
+
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must either reply or click 'Like' to see the hidden information contained here.</blockquote>
+</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[ianarturis]]></author>
+                <pubDate>Thu, 31 Dec 2026 23:57:37 +0800</pubDate>
+                </item>
+<item>
                 <title><![CDATA[【Deep Thoughts &amp; Laughters】The Hidden Wiki v3]]></title>
                 <link><![CDATA[https://sharemania.us/threads/the-hidden-wiki-v3.317561/]]></link>
                 <description><![CDATA[<article>
@@ -1868,58 +2078,5 @@ Greetings from the Netherlands, and Happy New Year!
 			</article>]]></description>
                 <author><![CDATA[NeoRey]]></author>
                 <pubDate>Thu, 31 Dec 2026 03:17:35 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【Cinema Center】MOVIE - Wrong Turn 6: Last Resort (2014) [UNRATED]]]></title>
-                <link><![CDATA[https://sharemania.us/threads/wrong-turn-6-last-resort-2014-unrated.317515/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					<img src="https://i.postimg.cc/d0WRvPhz/IMG-9346.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.postimg.cc/d0WRvPhz/IMG-9346.jpg" /><br />
-<br />
-<span style="color: #000000"><i>Wrong Turn 6: Last Resort </i></span>is a 2014 direct-to-video slasher horror film directed by Valeri Milev and written by Frank H. Woodward, serving as the sixth installment in the <i>Wrong Turn</i> franchise.<br />
-<br />
-Director: Valeri Milev<br />
-Language: English, AAC<br />
-Quality: 720p<br />
-Genre: Horror/Survival<br />
-Release Date: August 22, 2014 (USA)<br />
-<br />
-<div style="padding-left: 30px"><div style="padding-left: 30px"><div style="padding-left: 30px"><span style="text-decoration: underline">DOWNLOAD LINK:</span>&#8203;</div></div></div><span style="text-decoration: underline">
-
-
-
-<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
-	<div class="attribution type">Hidden Content:</div>
-	<blockquote>You must reply before you can see the hidden data contained here.</blockquote>
-</div></span>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[nickx2005]]></author>
-                <pubDate>Thu, 31 Dec 2026 02:57:32 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【Singles (lossless)】PACK - Sophie Ellis-Bextor with Disco Bambino - Dancing Without You (Original and Remixes)]]></title>
-                <link><![CDATA[https://sharemania.us/threads/sophie-ellis-bextor-with-disco-bambino-dancing-without-you-original-and-remixes.317514/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					I&#039;m looking for the whole package, hope someone can help!<br />
-<br />
-<br />
-Dancing Without You (Quarterhead Remix)<br />
-Dancing Without You (Quarterhead Extended Remix)<br />
-Dancing Without You (Krystal Klear Remix)<br />
-Dancing Without You (Krystal Klear Extended Remix)<br />
-Dancing Without You (Horse Meat Disco Remix)<br />
-Dancing Without You (Horse Meat Disco Extended Remix)<br />
-Dolce Follia (Dancing Without You) (Italian Version)<br />
-Dancing Without You (Extended Mix)
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[gonzalojqv]]></author>
-                <pubDate>Thu, 31 Dec 2026 02:49:22 +0800</pubDate>
                 </item>
                 </channel></rss>
