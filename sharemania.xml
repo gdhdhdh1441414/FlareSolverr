@@ -7,6 +7,145 @@
  <atom:link href="http://www.gettyimg.com/" rel="self" type="application/rss+xml" />
 
  <item>
+                <title><![CDATA[【Albums (lossless)】FLAC - Rage Against the Machine - Self-titled SACD [24bit-44.1kHz] (DR11)]]></title>
+                <link><![CDATA[https://sharemania.us/threads/rage-against-the-machine-self-titled-sacd-24bit-44-1khz-dr11.317603/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<div style="text-align: center"><img src="https://i.imgur.com/rCHvAnz.jpeg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.imgur.com/rCHvAnz.jpeg" /> <br />
+<br />
+Sounds great. They aren&#039;t selling it anymore unfortunately.<br />
+<br />
+DSD → Converted with DSD2PCM Multistage (64fp) → Outputted at PCM 352800kHz in 64-bit (float) → Normalized to -14 LUFS → Exported at 24-bit 44.1kHz FLAC<br />
+<br />
+&#8203;</div>
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">SACD FLAC conversion (DR11)</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">foobar2000 v2.25.8 / DR Meter v1.0.7<br />
+log date: 2026-05-24 19:59:09<br />
+<br />
+--------------------------------------------------------------------------------<br />
+Analyzed: Rage Against the Machine / Rage Against the Machine<br />
+--------------------------------------------------------------------------------<br />
+<br />
+DR         Peak           RMS       Duration Track<br />
+--------------------------------------------------------------------------------<br />
+DR10      -2.40 dBFS   -15.07 dBFS      4:05 01-Bombtrack<br />
+DR11      -2.81 dBFS   -15.67 dBFS      5:15 02-Killing in the Name<br />
+DR12      -1.93 dBFS   -15.98 dBFS      5:36 03-Take the Power Back<br />
+DR11      -1.73 dBFS   -16.46 dBFS      4:48 04-Settle for Nothing<br />
+DR10      -2.44 dBFS   -14.70 dBFS      5:10 05-Bullet in the Head<br />
+DR11      -2.26 dBFS   -15.48 dBFS      4:56 06-Know Your Enemy<br />
+DR11      -2.71 dBFS   -15.11 dBFS      6:04 07-Wake Up<br />
+DR12      -1.18 dBFS   -16.61 dBFS      5:31 08-Fistful of Steel<br />
+DR11      -2.48 dBFS   -15.28 dBFS      5:24 09-Township Rebellion<br />
+DR11      -1.92 dBFS   -15.26 dBFS      6:09 10-Freedom<br />
+--------------------------------------------------------------------------------<br />
+<br />
+Number of tracks:  10<br />
+Official DR value: DR11<br />
+<br />
+Samplerate:        44100 Hz<br />
+Channels:          2<br />
+Bits per sample:   24<br />
+Bitrate:           1599 kbps<br />
+Codec:             FLAC<br />
+================================================================================</div>
+</div><div style="text-align: center"><br />
+<br />
+&#8203;</div>
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Original CD (DR9)</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">foobar2000 1.3.17 / Dynamic Range Meter 1.1.1<br />
+log date: 2019-05-01 19:53:55<br />
+<br />
+--------------------------------------------------------------------------------<br />
+Analyzed: ? / ?<br />
+--------------------------------------------------------------------------------<br />
+<br />
+DR         Peak         RMS     Duration Track<br />
+--------------------------------------------------------------------------------<br />
+DR9        0.00 dB   -10.50 dB      4:05 ?-01 Bombtrack<br />
+DR9        0.00 dB   -10.33 dB      5:14 ?-02 Killing in the Name<br />
+DR9        0.00 dB   -11.60 dB      5:37 ?-03 Take the Power Back<br />
+DR9        0.00 dB   -13.51 dB      4:49 ?-04 Settle for Nothing<br />
+DR8        0.00 dB   -10.22 dB      5:10 ?-05 Bullet in the Head<br />
+DR10       0.00 dB   -12.03 dB      4:56 ?-06 Know Your Enemy<br />
+DR9        0.00 dB   -10.87 dB      6:04 ?-07 Wake Up<br />
+DR11       0.00 dB   -13.10 dB      5:31 ?-08 Fistful of Steel<br />
+DR11       0.00 dB   -11.90 dB      5:24 ?-09 Township Rebellion<br />
+DR10       0.00 dB   -11.86 dB      6:06 ?-10 Freedom<br />
+--------------------------------------------------------------------------------<br />
+<br />
+Number of tracks:  10<br />
+Official DR value: DR9<br />
+<br />
+Samplerate:        44100 Hz<br />
+Channels:          2<br />
+Bits per sample:   16<br />
+Bitrate:           1411 kbps<br />
+Codec:             PCM<br />
+================================================================================</div>
+</div><br />
+<br />
+
+
+
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
+		title="Click to reveal or hide spoiler"
+		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">2016 remaster (DR6)</span></span></button>
+	<div class="SpoilerTarget bbCodeSpoilerText">foobar2000 1.3.9 / Dynamic Range Meter 1.1.1 log date: 2016-08-07 09:45:06<br />
+ --------------------------------------------------------------------------------<br />
+Analyzed: Rage Against The Machine / Rage Against The Machine<br />
+--------------------------------------------------------------------------------<br />
+DR Peak RMS Duration Track<br />
+--------------------------------------------------------------------------------<br />
+DR5 -0.20 dB -6.85 dB 4:04 01-Bombtrack<br />
+DR7 -0.43 dB -8.55 dB 5:14 02-Killing In the Name<br />
+DR6 -0.02 dB -8.56 dB 5:37 03-Take the Power Back<br />
+DR6 -0.28 dB -9.84 dB 4:49 04-Settle for Nothing<br />
+DR5 -0.33 dB -7.43 dB 5:09 05-Bullet In the Head<br />
+DR6 -0.17 dB -8.37 dB 4:55 06-Know Your Enemy<br />
+DR5 -0.22 dB -7.25 dB 6:04 07-Wake Up<br />
+DR8 -0.32 dB -10.83 dB 5:31 08-Fistful of Steel<br />
+DR7 -0.43 dB -8.50 dB 5:24 09-Township Rebellion<br />
+DR6 -0.44 dB -8.98 dB 6:06 10-Freedom<br />
+--------------------------------------------------------------------------------<br />
+Number of tracks: 10<br />
+Official DR value: DR6<br />
+<br />
+Samplerate: 44100 Hz<br />
+Channels: 2<br />
+Bits per sample: 24 <br />
+Bitrate: 2116 kbps<br />
+Codec: PCM<br />
+================================================================================</div>
+</div><br />
+<br />
+<div style="text-align: center">
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must either reply or click 'Like' to see the hidden information contained here.</blockquote>
+</div>if you have any problems with unpacking please write a comment so i can fix it&#8203;</div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[someone5112]]></author>
+                <pubDate>Fri, 01 Jan 2027 20:33:20 +0800</pubDate>
+                </item>
+<item>
                 <title><![CDATA[【Requests】[REQ CAP] - Jools Holland Hootenanny (BBC)]]></title>
                 <link><![CDATA[https://sharemania.us/threads/jools-holland-hootenanny-bbc.317602/]]></link>
                 <description><![CDATA[<article>
@@ -3329,96 +3468,5 @@ Transfer.it<br />
 			</article>]]></description>
                 <author><![CDATA[withcap]]></author>
                 <pubDate>Thu, 31 Dec 2026 17:49:25 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【UPSCALED】Timbaland - Carry Out (feat. Justin Timberlake) [Non-AI 1080p]]]></title>
-                <link><![CDATA[https://sharemania.us/threads/timbaland-carry-out-feat-justin-timberlake-non-ai-1080p.317553/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					<img src="https://i.ibb.co/6MTqBs8/sdfsd-716.png" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.ibb.co/6MTqBs8/sdfsd-716.png" /><br />
-<div style="text-align: center"><b>Source</b>: Master ProRes&#8203;</div>
-
-
-<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
-	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
-		title="Click to reveal or hide spoiler"
-		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">MediaInfo</span></span></button>
-	<div class="SpoilerTarget bbCodeSpoilerText">
-
-<div class="bbCodeBlock bbCodeCode">
-	<div class="type">Code:</div>
-	<pre>
-General
-Format                                   : Matroska
-Format version                           : Version 4
-File size                                : 734 MiB
-Duration                                 : 3 min 52 s
-Overall bit rate                         : 26.5 Mb/s
-Frame rate                               : 23.976 FPS
-Encoded date                             : 2026-12-31 09:29:40 UTC
-Writing application                      : mkvmerge 103.0 ('The Darkness') 64-bit
-Writing library                          : libebml v1.4.7 + libmatroska v1.7.2
-
-Video
-ID                                       : 1
-Format                                   : HEVC
-Format/Info                              : High Efficiency Video Coding
-Format profile                           : Main 10@L4@Main
-Codec ID                                 : V_MPEGH/ISO/HEVC
-Duration                                 : 3 min 52 s
-Bit rate                                 : 24.2 Mb/s
-Width                                    : 1 920 pixels
-Height                                   : 1 080 pixels
-Display aspect ratio                     : 16:9
-Frame rate mode                          : Constant
-Frame rate                               : 23.976 (24000/1001) FPS
-Color space                              : YUV
-Chroma subsampling                       : 4:2:0
-Bit depth                                : 10 bits
-Scan type                                : Progressive
-Bits/(Pixel*Frame)                       : 0.486
-Stream size                              : 670 MiB (91%)
-Language                                 : English
-Default                                  : Yes
-Forced                                   : Yes
-Color range                              : Limited
-Color primaries                          : BT.601 NTSC
-Transfer characteristics                 : BT.601
-Matrix coefficients                      : BT.601
-
-Audio
-ID                                       : 2
-Format                                   : PCM
-Format settings                          : Little / Signed
-Codec ID                                 : A_PCM/INT/LIT
-Duration                                 : 3 min 52 s
-Bit rate mode                            : Constant
-Bit rate                                 : 2 304 kb/s
-Channel(s)                               : 2 channels
-Sampling rate                            : 48.0 kHz
-Frame rate                               : 25.002 FPS (1920 SPF)
-Bit depth                                : 24 bits
-Stream size                              : 63.9 MiB (9%)
-Language                                 : English
-Default                                  : Yes
-Forced                                   : No
-
-</pre>
-</div></div>
-</div>
-
-
-<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
-	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
-		title="Click to reveal or hide spoiler"
-		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Download</span></span></button>
-	<div class="SpoilerTarget bbCodeSpoilerText"><a href="https://send.now/ivl7tw6brbe1" target="_blank" class="externalLink" rel="nofollow">Mirror1 </a>| <a href="https://usersdrive.com/sbq5jiyulyfh.html" target="_blank" class="externalLink" rel="nofollow">Mirror2</a></div>
-</div>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[JL92]]></author>
-                <pubDate>Thu, 31 Dec 2026 17:41:28 +0800</pubDate>
                 </item>
                 </channel></rss>
