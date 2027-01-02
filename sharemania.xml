@@ -7,6 +7,27 @@
  <atom:link href="http://www.gettyimg.com/" rel="self" type="application/rss+xml" />
 
  <item>
+                <title><![CDATA[【Albums (lossless)】FLAC - Say Now - Say what you see | Qobuz 24bit / 48.0kHz]]></title>
+                <link><![CDATA[https://sharemania.us/threads/say-now-say-what-you-see-qobuz-24bit-48-0khz.317658/]]></link>
+                <description><![CDATA[<article>
+				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
+					
+					<div style="text-align: center"><img src="https://resources.tidal.com/images/fc668bc1/d250/4a4f/98af/5910fce9d645/1280x1280.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://resources.tidal.com/images/fc668bc1/d250/4a4f/98af/5910fce9d645/1280x1280.jpg" /> <br />
+
+
+
+
+<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
+	<div class="attribution type">Hidden Content:</div>
+	<blockquote>You must reply before you can see the hidden data contained here.</blockquote>
+</div></div>
+					<div class="messageTextEndMarker">&nbsp;</div>
+				</blockquote>
+			</article>]]></description>
+                <author><![CDATA[aove]]></author>
+                <pubDate>Sat, 02 Jan 2027 14:33:21 +0800</pubDate>
+                </item>
+<item>
                 <title><![CDATA[【HD Live Performances】WEB-DL - Say Now - No pyjamas (Live From London) | Apple Music 2160p h265 AAC2.0]]></title>
                 <link><![CDATA[https://sharemania.us/threads/say-now-no-pyjamas-live-from-london-apple-music-2160p-h265-aac2-0.317657/]]></link>
                 <description><![CDATA[<article>
@@ -3402,218 +3423,5 @@ Please Help!<br />
 			</article>]]></description>
                 <author><![CDATA[tjdeo0405]]></author>
                 <pubDate>Fri, 01 Jan 2027 23:09:22 +0800</pubDate>
-                </item>
-<item>
-                <title><![CDATA[【HD Live Performances】HDTV - Dick Clark&#039;s New Year&#039;s Rockin&#039; Eve With Ryan Seacrest 2027 ABC 1080i HDTV MPEG2 DD5.1-sidmonster]]></title>
-                <link><![CDATA[https://sharemania.us/threads/dick-clarks-new-years-rockin-eve-with-ryan-seacrest-2027-abc-1080i-hdtv-mpeg2-dd5-1-sidmonster.317609/]]></link>
-                <description><![CDATA[<article>
-				<blockquote class="messageText SelectQuoteContainer ugc baseHtml">
-					
-					<div style="text-align: center"><img src="https://i.postimg.cc/y8CjfKPR/MV5BNj-Vh-YTJh-Z.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.postimg.cc/y8CjfKPR/MV5BNj-Vh-YTJh-Z.jpg" /><br />
-<br />
-
-
-
-<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
-	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
-		title="Click to reveal or hide spoiler"
-		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Details</span></span></button>
-	<div class="SpoilerTarget bbCodeSpoilerText">
-
-<div class="bbCodeBlock bbCodeCode">
-	<div class="type">Code:</div>
-	<pre>
-Format                                   : Matroska
-Format version                           : Version 4
-File size                                : 22.1 GiB
-Duration                                 : 5 h 19 min
-Overall bit rate mode                    : Variable
-Overall bit rate                         : 9 918 kb/s
-Frame rate                               : 29.970 FPS
-Writing application                      : VideoReDo (Lavf58.29.100)
-Writing library                          : VideoReDo (Lavf58.29.100)
-ErrorDetectionType                       : Per level 1
-
-Video
-ID                                       : 1
-Format                                   : MPEG Video
-Format version                           : Version 2
-Format profile                           : Main@High
-Format settings                          : CustomMatrix / BVOP
-Format settings, BVOP                    : Yes
-Format settings, Matrix                  : Custom
-Format settings, GOP                     : Variable
-Format settings, picture structure       : Frame
-Codec ID                                 : V_MPEG2
-Codec ID/Info                            : MPEG 1 or 2 Video
-Duration                                 : 5 h 19 min
-Bit rate mode                            : Variable
-Bit rate                                 : 9 336 kb/s
-Maximum bit rate                         : 19.4 Mb/s
-Width                                    : 1 920 pixels
-Height                                   : 1 080 pixels
-Display aspect ratio                     : 16:9
-Active Format Description                : Full frame 16:9 image
-Frame rate mode                          : Constant
-Frame rate                               : 29.970 (30000/1001) FPS
-Color space                              : YUV
-Chroma subsampling                       : 4:2:0
-Bit depth                                : 8 bits
-Scan type                                : Interlaced
-Scan order                               : Top Field First
-Compression mode                         : Lossy
-Bits/(Pixel*Frame)                       : 0.150
-Time code of first frame                 : 09:43:51;27
-Time code source                         : Group of pictures header
-Stream size                              : 20.8 GiB (94%)
-Default                                  : No
-Forced                                   : No
-
-Audio
-ID                                       : 2
-Format                                   : AC-3
-Format/Info                              : Audio Coding 3
-Commercial name                          : Dolby Digital
-Codec ID                                 : A_AC3
-Duration                                 : 5 h 19 min
-Bit rate mode                            : Constant
-Bit rate                                 : 384 kb/s
-Channel(s)                               : 6 channels
-Original channel layout                  : L R C LFE Ls Rs
-Sampling rate                            : 48.0 kHz
-Frame rate                               : 31.250 FPS (1536 SPF)
-Compression mode                         : Lossy
-Delay relative to video                  : 27 ms
-Stream size                              : 878 MiB (4%)
-Language                                 : English
-Service kind                             : Complete Main
-Default                                  : Yes
-Forced                                   : No
-Dialog Normalization                     : -24 dB
-compr                                    : 3.15 dB
-dynrng                                   : 2.96 dB
-Center mix level (cmixlev)               : -3.0 dB
-Surround mix level (surmixlev)           : -3 dB
-ltrtcmixlev                              : -3.0 dB
-ltrtsurmixlev                            : -3.0 dB
-lorocmixlev                              : -3.0 dB
-lorosurmixlev                            : -3.0 dB
-Dialogue normalization, average          : -24 dB
-Dialogue normalization, minimum          : -24 dB
-Dialogue normalization, maximum          : -24 dB
-
-Text #1
-ID                                       : 1-CC1
-Format                                   : EIA-608
-Muxing mode                              : A/53 / DTVCC Transport
-Muxing mode, more info                   : Muxed in Video #1
-Duration                                 : 5 h 19 min
-Start time                               : 11 s 578 ms
-Bit rate mode                            : Constant
-Stream size                              : 0.00 Bytes (0%)
-Count of frames before first event       : 369
-Type of the first event                  : RollUp
-
-Text #2
-ID                                       : 1-1
-Format                                   : EIA-708
-Muxing mode                              : A/53 / DTVCC Transport
-Muxing mode, more info                   : Muxed in Video #1
-Duration                                 : 5 h 19 min
-Bit rate mode                            : Constant
-Stream size                              : 0.00 Bytes (0%)
-Count of events                          : 346
-Count of lines                           : 614
-Maximum count of lines per event         : 2
-Maximum count of characters per line     : 28
-
-Text #3
-ID                                       : 1-2
-Format                                   : EIA-708
-Muxing mode                              : A/53 / DTVCC Transport
-Muxing mode, more info                   : Muxed in Video #1
-Duration                                 : 5 h 19 min
-Bit rate mode                            : Constant
-Stream size                              : 0.00 Bytes (0%)
-
-Menu
-00:00:00.000                             : Chapter 1
-02:54:20.727                             : Chapter 2
-</pre>
-</div></div>
-</div><br />
-<img src="https://i.postimg.cc/B6wkKYRp/Dick-Clarks-New-Years-Rockin-Eve-With-Ryan-Seacrest-2027-ABC-1080i-HDTV-MPEG2-DD5-1-sidmonster-mkv-t.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.postimg.cc/B6wkKYRp/Dick-Clarks-New-Years-Rockin-Eve-With-Ryan-Seacrest-2027-ABC-1080i-HDTV-MPEG2-DD5-1-sidmonster-mkv-t.jpg" /><br />
-<br />
-<img src="https://i.postimg.cc/NMvQF57N/Dick-Clarks-New-Years-Rockin-Eve-With-Ryan-Seacrest-2027-ABC-1080i-HDTV-MPEG2-DD5-1-sidmonster-mkv-s.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.postimg.cc/NMvQF57N/Dick-Clarks-New-Years-Rockin-Eve-With-Ryan-Seacrest-2027-ABC-1080i-HDTV-MPEG2-DD5-1-sidmonster-mkv-s.jpg" /><br />
-<br />
-<img src="https://i.postimg.cc/F98RwKSM/Dick-Clarks-New-Years-Rockin-Eve-With-Ryan-Seacrest-2027-ABC-1080i-HDTV-MPEG2-DD5-1-sidmonster-mkv-s.jpg" class="bbCodeImage LbImage" alt="[&#x200B;IMG]" data-url="https://i.postimg.cc/F98RwKSM/Dick-Clarks-New-Years-Rockin-Eve-With-Ryan-Seacrest-2027-ABC-1080i-HDTV-MPEG2-DD5-1-sidmonster-mkv-s.jpg" /><br />
-<br />
-<b><br />
-<span style="color: rgb(179, 0, 179)">______________________________________________</span></b><br />
-<span style="color: rgb(0, 0, 255)"><br />
-</span><br />
-<b><span style="color: rgb(0, 0, 255)">Download:</span></b><br />
-<br />
-
-
-
-<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
-	<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly"
-		title="Click to reveal or hide spoiler"
-		data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Lineup</span></span></button>
-	<div class="SpoilerTarget bbCodeSpoilerText">
-
-<div class="bbCodeBlock bbCodeCode">
-	<div class="type">Code:</div>
-	<pre>Bebe Rexha
-Becky G
-Boyz II Men
-Brooks &amp; Dunn
-Carly Rae Jepsen
-Chaka Khan
-Charlie Puth
-DJ Cassidy’s “Pass the Mic Live!”
-Ashanti
-Nelly
-NE-YO
-Earth, Wind &amp; Fire
-Flo Rida
-Hilary Duff
-JADE
-Journey
-Lainey Wilson
-Luke Bryan
-Megan Moroney
-Natasha Bedingfield
-RAYE
-Amma
-Absolutely
-Riley Green
-Shaboozey
-Stella Lefty
-Vincent Mason
-Teddy Swims
-The Beaches
-The Smashing Pumpkins
-Frank Iero
-The Womack Sisters
-Third Eye Blind
-Train</pre>
-</div></div>
-</div><br />
-
-
-
-
-<div class="bbCodeBlock bbCodeVfcHH HiddenContent">
-	<div class="attribution type">Hidden Content:</div>
-	<blockquote>You must reply before you can see the hidden data contained here.</blockquote>
-</div><br />
-<b><span style="color: rgb(179, 0, 179)">______________________________________________________________</span></b>&#8203;</div>
-					<div class="messageTextEndMarker">&nbsp;</div>
-				</blockquote>
-			</article>]]></description>
-                <author><![CDATA[sidmonster1231]]></author>
-                <pubDate>Fri, 01 Jan 2027 22:41:21 +0800</pubDate>
                 </item>
                 </channel></rss>
